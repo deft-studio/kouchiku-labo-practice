@@ -1,0 +1,18 @@
+# 秘密の値（テンプレートの .env*.example だけはGitに入れる）
+.env*
+!.env*.example
+.dev.vars*
+*.pem
+.vercel
+
+# 依存・ビルドの成果物
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# OS・エディターのゴミ
+.DS_Store
+Thumbs.db
