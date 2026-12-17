@@ -105,7 +105,7 @@ distribution: 個人用（配布不可）
 - **回数の制限**：同じIPアドレスから、10分に10回まで。コードの中で、Upstashに数を置いて数える（[decisions/0002](decisions/0002-rate-limit-in-code-with-upstash.md)）
   - IPアドレスは、Vercelが上書きする値（`x-forwarded-for`）から取る。`cf-connecting-ip`はCloudflareの値で、Vercelでは送る人が好きな値を書けるため使わない
   - Upstashにつながらない時や、鍵が入っていない時は、AIを呼ばずにエラーを返す（通さない）
-- **利用料の上限**：AIの提供元（Anthropic）に、この商品専用の作業場所（Workspace）と鍵を作り、そこに月5ドルの上限を設定する。最初からある作業場所の上限は、一部の使用を数えないと公式の説明にあるため。上限に当たった時は、画面にそのお知らせを出す。1回の提案の金額は環境構築のタスクで確かめ、合わなければ見直す
+- **利用料の上限**：AIの提供元（Anthropic）に、この商品専用の作業場所（Workspace）と鍵を作り、そこに月5ドルの上限を設定する。最初からある作業場所の上限は、一部の使用を数えないと公式の説明にあるため。上限に当たった時は、画面にそのお知らせを出す。1回の提案の金額は、本物のAIで試すタスクで確かめ、合わなければ見直す
 - **入力の長さ**：自由に文字を入れる欄は無い。AIに送るのは、ポケモンの番号と形式だけ。形式は`singles`と`doubles`の2つだけ、番号は手元の一覧にあるものだけを通す。それ以外はAIを呼ばずにエラーを返す
 - **AIに渡す権限**：AIの出力は画面に表示するだけ。保存や外部への送信はさせない
 
@@ -128,7 +128,7 @@ distribution: 個人用（配布不可）
 
 - **画面とサーバー**：Next.js＋shadcn/ui。今の商品と同じ形にして、PRを読む時に迷う所を減らす
 - **公開先**：Vercel。PRごとにプレビューのURLができ、レビューの時に動きを確かめられるため（[decisions/0001](decisions/0001-deploy-on-vercel.md)）
-- **AI**：Claude（Anthropic API）。目指す完成形（`kouchiku-labo-template`）と同じにして、見比べられるようにする。モデルは環境構築のタスクで、品質と利用料を見て決める
+- **AI**：Claude（Anthropic API）。目指す完成形（`kouchiku-labo-template`）と同じにして、見比べられるようにする。モデルは、本物のAIで試すタスクで、品質と利用料を見て決める
 - **回数の制限**：Upstash（Redis）で、コードの中で数える（[decisions/0002](decisions/0002-rate-limit-in-code-with-upstash.md)）
 - **ポケモンのデータ**：DBを使わず、PokéAPIとSmogonの公開データを、スクリプトでJSONのファイルにして持つ（[decisions/0003](decisions/0003-pokemon-data-as-json-files.md)）
 
