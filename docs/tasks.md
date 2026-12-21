@@ -6,10 +6,7 @@
 
 ## タスク一覧
 
-### 1. 環境構築①：アプリのひな形とテストの仕組み
-- 対応する要件：6.3, 8.3
-- 完了条件（/goal用）：
-  > `feature/setup`ブランチを作成し、商品の直下に、Next.js（App Router・TypeScript・Tailwind）とshadcn/uiの空のアプリを作る（create-next-appは直下に`README.md`・`.github/`があると止まるので、一時フォルダに作ってから中身を直下へ移し、`README.md`は商品のものを残し、`.gitignore`は直下の1つにまとめる。create-next-appが`AGENTS.md`などを作った場合は、そのまま残す〈中身はタスク2で書く〉）。`.gitignore`には少なくとも`.env*`・`!.env*.example`・`.dev.vars*`・`*.pem`・`.vercel`を入れる。`.env.local.example`と`.env.local`を作る（AnthropicとUpstashの鍵の欄。値は`sk-ant-dummy-for-build`のようなダミー）。Tailwindの読む対象から`docs/`を外す（CSSに`@source not "../docs";`のように、CSSファイルの場所からのパスで書く）。テストの仕組み（Vitest）を入れ、`npm test`・`npm run lint`・`npm run typecheck`・`npm run build`が動くようにする。`.github/dependabot.yml`を`_infra/templates/dependabot-template.yml`から作り（npmとgithub-actionsの分だけ残す）、`gh api -X PUT repos/deft-studio/kouchiku-labo-practice/vulnerability-alerts`と`gh api -X PUT repos/deft-studio/kouchiku-labo-practice/automated-security-fixes`を実行する。全テスト・lint・型チェック・ビルドが終了コード0で通ることを確かめる。PRを作ったら、PRに付くClaudeのレビューの指摘のうち、正しさと要件に関わるものを直す（レビューの仕組みはタスク3で入るので、このPRでは付かない）。PRの本文には、この完了条件の全文と、直した資料を書き、変えたファイルを「自動で作られたファイル」と「手で書いた・直したファイル」に分けて並べる。確認できたらPRを作成して終了する。最大30ターンで完了しない場合は、途中経過を報告して停止する。けいとさんの操作や許可が必要で進めなくなった場合は、必要な操作を報告して停止する。
+### 1. 環境構築①：アプリのひな形とテストの仕組み✅2026-12-21（PR [#2](https://github.com/deft-studio/kouchiku-labo-practice/pull/2)）
 
 ### 2. 環境構築②：AGENTS.mdとVercelの公開
 - 対応する要件：6.1, 6.2, 6.4, 7.6, 8.3
