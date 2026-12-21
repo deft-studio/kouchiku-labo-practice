@@ -16,3 +16,7 @@ next-env.d.ts
 # OS・エディターのゴミ
 .DS_Store
 Thumbs.db
+
+# テスト・npmの記録
+coverage/
+npm-debug.log*

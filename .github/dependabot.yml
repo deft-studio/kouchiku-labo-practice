@@ -1,0 +1,18 @@
+# 小さい更新（minor・patch）は1つのPRにまとめ、大きい更新（major）は1つずつ出る。
+# 脆弱性の修正のPR（Dependabot security updates）は、GitHubのリポジトリの設定で有効にしている。
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
