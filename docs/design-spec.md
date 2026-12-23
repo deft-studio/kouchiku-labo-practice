@@ -130,12 +130,12 @@ distribution: 個人用（配布不可）
 - **使いやすさ**：
   - 8.9 専門用語に説明を付ける
   - 8.10 キーボードだけでもポケモンを選べる
-- **公開・非公開**：リポジトリは非公開。機密情報・個人情報は、公開・非公開を問わず、どこにも書かない（`AGENTS.md`の共通の決まり）
+- **公開・非公開**：リポジトリは公開（Vercelの無料プランでGitHubとつなぐため。[decisions/0004](decisions/0004-make-repository-public.md)）。アプリは公開しない（6.1のVercelの保護をすべてのURLにかける）。機密情報・個人情報は、公開・非公開を問わず、どこにも書かない（`AGENTS.md`の共通の決まり）
 
 ## 技術選定
 
 - **画面とサーバー**：Next.js＋shadcn/ui。今の商品と同じ形にして、PRを読む時に迷う所を減らす
-- **公開先**：Vercel。PRごとにプレビューのURLができ、レビューの時に動きを確かめられるため（[decisions/0001](decisions/0001-deploy-on-vercel.md)）
+- **公開先**：Vercel。PRごとにプレビューのURLができ、レビューの時に動きを確かめられるため（[decisions/0001](decisions/0001-deploy-on-vercel.md)）。無料プランでつなぐため、リポジトリは公開にした（[decisions/0004](decisions/0004-make-repository-public.md)）
 - **AI**：Claude（Anthropic API）。目指す完成形（`kouchiku-labo-template`）と同じにして、見比べられるようにする。モデルは、本物のAIで試すタスクで、品質と利用料を見て決める
 - **回数の制限**：Upstash（Redis）で、コードの中で数える（[decisions/0002](decisions/0002-rate-limit-in-code-with-upstash.md)）
 - **ポケモンのデータ**：DBを使わず、PokéAPIとSmogonの公開データを、スクリプトでJSONのファイルにして持つ（[decisions/0003](decisions/0003-pokemon-data-as-json-files.md)）
