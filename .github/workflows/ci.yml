@@ -1,0 +1,56 @@
+name: CI
+
+# mainへのpushとmain向けのPRで、機械的に判定できるチェックを流す。
+# 公開はVercelのGit連携が行うので、公開用のワークフロー（cd.yml）は作らない。
+# 判定・計算（候補の検索・入力の確かめ・AIの返事の合格の基準・回数の制限）の振る舞いを、Vitestの単体テストで確かめる。
+# 画面の動きを自動で確かめるテスト（Playwright等）は入れない。画面を変えたPRでは、AIが手元のブラウザで開いてスクリーンショットを貼り、
+# 私がPRごとのプレビューで動きを確かめる（AGENTS.mdの「完了の基準」）。画面が少ない練習用のため、その手間で足りる。
+# Anthropic・Upstashの鍵は、このワークフローに渡さない（ビルドは鍵なしで通る。テストではAIを偽物に差し替える）。
+#
+# 秘密の値（鍵・トークン）の検出は、このワークフローでは行わない。リポジトリが公開のため（decisions/0004）、
+# GitHubの秘密の値のスキャンとpushの保護（どちらも公開リポジトリは無料）をオンにして、そちらに任せている。
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  # 資料の中のリンク切れ（消したファイル・名前を変えたファイルへのリンク）を見つける。
+  # 外のURLは、相手のサイトの都合で落ちてCIが不安定になるので見ない（--offline）。
+  # リポジトリの外（deft-studioの_infra/）を指すリンクは、CIの中には無いので除く
+  link-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 資料のリンク切れ
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --offline --no-progress --exclude '_infra/' './**/*.md'
+          fail: true
+
+  lint-typecheck-test-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+      - run: npm ci
+      - name: 依存パッケージの脆弱性（本番で動く部品）
+        run: npm audit --omit=dev --audit-level=high
+      # 開発用の道具（ビルド・lint・テストにだけ使う物）の中の脆弱性は、公開されるページの中では動かないため、表示のみにする。
+      # 2026-12-24の時点では、開発用の道具を含めて0件
+      - name: 依存パッケージの脆弱性（開発用の道具を含む全体・結果の表示のみ）
+        run: npm audit --audit-level=high
+        continue-on-error: true
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - name: ビルド
+        run: npm run build
