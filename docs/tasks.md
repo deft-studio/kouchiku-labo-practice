@@ -13,7 +13,7 @@
 ### 3. CIとPRへのClaudeのレビュー
 - 対応する要件：6.3
 - 完了条件（/goal用）：
-  > `feature/ci`ブランチを作成し、`_infra/templates/`の`ci-template.yml`（秘密の値の検出・資料のリンク切れ・依存の検査・lint・型・テスト・ビルド）と`claude-review-template.yml`から`.github/workflows/`を作る（公開はVercelのGit連携が行うので、CDのワークフローは作らない）。Anthropicの鍵は、CIのビルドに渡さない。PRでCIの全ジョブが成功することを確かめる。`AGENTS.md`の「いつ何を直すか」に沿って資料を直す。PRの本文には、この完了条件の全文と、直した資料を書く（Claudeのレビューは、この仕組みを足すPRでは動かない）。PRを作成し、けいとさんに、ClaudeのGitHubアプリのインストールとSecrets（`CLAUDE_CODE_OAUTH_TOKEN`）の登録の手順を報告して終了する。最大25ターンで完了しない場合は、途中経過を報告して停止する。けいとさんの操作や許可が必要で進めなくなった場合は、必要な操作を報告して停止する。
+  > `feature/ci`ブランチを作成し、`_infra/templates/`の`ci-template.yml`（秘密の値の検出・資料のリンク切れ・依存の検査・lint・型・テスト・ビルド）と`claude-review-template.yml`から`.github/workflows/`を作る（公開はVercelのGit連携が行うので、CDのワークフローは作らない）。Anthropicの鍵は、CIのビルドに渡さない。PRでCIの全ジョブが成功することを確かめる。mainを守るGitHubのruleset（mainの削除・force-push・PRを通さない更新を止め、CIの全ジョブの成功をマージの条件にする）を設定し、`gh api`で設定を確かめる。`AGENTS.md`の「いつ何を直すか」に沿って資料を直す。PRの本文には、この完了条件の全文と、直した資料を書く（Claudeのレビューは、この仕組みを足すPRでは動かない）。PRを作成し、けいとさんに、ClaudeのGitHubアプリのインストールとSecrets（`CLAUDE_CODE_OAUTH_TOKEN`）の登録の手順を報告して終了する。最大25ターンで完了しない場合は、途中経過を報告して停止する。けいとさんの操作や許可が必要で進めなくなった場合は、必要な操作を報告して停止する。
 
 ### 4. ポケモンのデータ①：一覧と詳しいデータ
 - 対応する要件：1.7, 1.8, 8.6
