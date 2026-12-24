@@ -8,15 +8,12 @@
 
 ### 1. 環境構築①：アプリのひな形とテストの仕組み✅2026-12-21（PR [#2](https://github.com/deft-studio/kouchiku-labo-practice/pull/2)）
 
-### 2. 環境構築②：AGENTS.mdとVercelの公開
-- 対応する要件：6.1, 6.2, 6.4, 7.6, 8.3
-- 完了条件（/goal用）：
-  > `feature/agents-vercel`ブランチを作成し、直下に`AGENTS.md`と`CLAUDE.md`（中身は`@AGENTS.md`の1行）を書く（create-next-appが作ったNext.jsの2つのブロックのうち、ルールのブロック〈`nextjs-agent-rules`〉は消さず下に残す。更新のお知らせのブロック〈`nextjs-agent-upgrade`〉は、`next.config.ts`に`experimental: { agentUpgrade: false }`を足して`npm run dev`を1回起動し、消えたことを確かめる。更新はDependabotのPRにまとめ、別の作業のPRに混ざらないようにするため）。`AGENTS.md`は`_infra/templates/agents-template.md`の共通の文をそのまま使い、欄を次で埋める：土台になるつながり＝「ポケモンのデータ（JSONのファイル）と外部（Claude API・Upstash）とのつながり」、フォルダの分け方＝「判定・計算（候補の検索・入力の確かめ・AIの返事の合格の基準・回数の制限）は`lib/`、AIを呼ぶ所は`lib/`の中の1か所だけ、画面は`app/`・`components/`、データを作るスクリプトは`scripts/`に分ける」、流すコマンド＝「全テスト・lint・型チェック・ビルド（`npm test`・`npm run lint`・`npm run typecheck`・`npm run build`）」、守る条件＝「AIの窓口には、回数の制限（Upstashにつながらない時は止める）と、決まった値だけを通す入力の確かめを必ず付ける。AIの出力は画面にただの文字として表示するだけで、保存や外部への送信をさせない」と「AnthropicとUpstashの鍵は、サーバー側だけで使い、ブラウザに出さない（`NEXT_PUBLIC_`で始まる名前にしない）。エラーをまるごとログに出さない」、ほかの資料＝`scripts/`の行、いつ何を直すか＝`docs/runbook.md`と`docs/legal-review.md`の行を消す（公開しないため）、コマンド＝起動`npm run dev`・確かめる`npm test`・`npm run lint`・`npm run typecheck`・`npm run build`・公開「PRごとにVercelがプレビューを作り、mainへのマージで本番に公開する（手で公開しない）」（学習用の章は入れない）。Vercelのプロジェクトを作ってGitHubとつなぎ、Deployment Protection（Vercel Authentication）を「All Deployments」にする。PRのプレビューのURLと本番のURLを、ログインしていない状態（`curl`）で開くと断られることを確かめる。全テスト・lint・型チェック・ビルドが終了コード0で通ることを確かめる。PRを作ったら、PRに付くClaudeのレビューの指摘のうち、正しさと要件に関わるものを直す（レビューの仕組みはタスク3で入るので、このPRでは付かない）。`AGENTS.md`の「いつ何を直すか」に沿って資料を直す。PRの本文には、この完了条件の全文と、直した資料を書く。確認できたらPRを作成して終了する。最大25ターンで完了しない場合は、途中経過を報告して停止する。けいとさんの操作や許可が必要で進めなくなった場合は、必要な操作を報告して停止する。
+### 2. 環境構築②：AGENTS.mdとVercelの公開✅2026-12-24（PR [#6](https://github.com/deft-studio/kouchiku-labo-practice/pull/6)）
 
 ### 3. CIとPRへのClaudeのレビュー
 - 対応する要件：6.3
 - 完了条件（/goal用）：
-  > `feature/ci`ブランチを作成し、`_infra/templates/`の`ci-template.yml`（秘密の値の検出・資料のリンク切れ・依存の検査・lint・型・テスト・ビルド）と`claude-review-template.yml`から`.github/workflows/`を作る（公開はVercelのGit連携が行うので、CDのワークフローは作らない）。Anthropicの鍵は、CIのビルドに渡さない。PRでCIの全ジョブが成功することを確かめる。`AGENTS.md`の「いつ何を直すか」に沿って資料を直す。PRの本文には、この完了条件の全文と、直した資料を書く（Claudeのレビューは、この仕組みを足すPRでは動かない）。PRを作成し、けいとさんに、ClaudeのGitHubアプリのインストールとSecrets（`CLAUDE_CODE_OAUTH_TOKEN`）の登録の手順を報告して終了する。最大25ターンで完了しない場合は、途中経過を報告して停止する。けいとさんの操作や許可が必要で進めなくなった場合は、必要な操作を報告して停止する。
+  > `feature/ci`ブランチを作成し、`_infra/templates/`の`ci-template.yml`（秘密の値の検出・資料のリンク切れ・依存の検査・lint・型・テスト・ビルド）と`claude-review-template.yml`から`.github/workflows/`を作る（公開はVercelのGit連携が行うので、CDのワークフローは作らない）。Anthropicの鍵は、CIのビルドに渡さない。PRでCIの全ジョブが成功することを確かめる。mainを守るGitHubのruleset（mainの削除・force-push・PRを通さない更新を止め、CIの全ジョブの成功をマージの条件にする）を設定し、`gh api`で設定を確かめる。`AGENTS.md`の「いつ何を直すか」に沿って資料を直す。PRの本文には、この完了条件の全文と、直した資料を書く（Claudeのレビューは、この仕組みを足すPRでは動かない）。PRを作成し、けいとさんに、ClaudeのGitHubアプリのインストールとSecrets（`CLAUDE_CODE_OAUTH_TOKEN`）の登録の手順を報告して終了する。最大25ターンで完了しない場合は、途中経過を報告して停止する。けいとさんの操作や許可が必要で進めなくなった場合は、必要な操作を報告して停止する。
 
 ### 4. ポケモンのデータ①：一覧と詳しいデータ
 - 対応する要件：1.7, 1.8, 8.6
