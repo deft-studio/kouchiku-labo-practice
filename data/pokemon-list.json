@@ -1,0 +1,7834 @@
+[
+  {
+    "id": "bulbasaur",
+    "dexNumber": 1,
+    "nameJa": "フシギダネ",
+    "nameEn": "Bulbasaur",
+    "types": [
+      "くさ",
+      "どく"
+    ]
+  },
+  {
+    "id": "ivysaur",
+    "dexNumber": 2,
+    "nameJa": "フシギソウ",
+    "nameEn": "Ivysaur",
+    "types": [
+      "くさ",
+      "どく"
+    ]
+  },
+  {
+    "id": "venusaur",
+    "dexNumber": 3,
+    "nameJa": "フシギバナ",
+    "nameEn": "Venusaur",
+    "types": [
+      "くさ",
+      "どく"
+    ]
+  },
+  {
+    "id": "charmander",
+    "dexNumber": 4,
+    "nameJa": "ヒトカゲ",
+    "nameEn": "Charmander",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "charmeleon",
+    "dexNumber": 5,
+    "nameJa": "リザード",
+    "nameEn": "Charmeleon",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "charizard",
+    "dexNumber": 6,
+    "nameJa": "リザードン",
+    "nameEn": "Charizard",
+    "types": [
+      "ほのお",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "squirtle",
+    "dexNumber": 7,
+    "nameJa": "ゼニガメ",
+    "nameEn": "Squirtle",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "wartortle",
+    "dexNumber": 8,
+    "nameJa": "カメール",
+    "nameEn": "Wartortle",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "blastoise",
+    "dexNumber": 9,
+    "nameJa": "カメックス",
+    "nameEn": "Blastoise",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "ekans",
+    "dexNumber": 23,
+    "nameJa": "アーボ",
+    "nameEn": "Ekans",
+    "types": [
+      "どく"
+    ]
+  },
+  {
+    "id": "arbok",
+    "dexNumber": 24,
+    "nameJa": "アーボック",
+    "nameEn": "Arbok",
+    "types": [
+      "どく"
+    ]
+  },
+  {
+    "id": "pikachu",
+    "dexNumber": 25,
+    "nameJa": "ピカチュウ",
+    "nameEn": "Pikachu",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "raichu",
+    "dexNumber": 26,
+    "nameJa": "ライチュウ",
+    "nameEn": "Raichu",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "raichu-alola",
+    "dexNumber": 26,
+    "nameJa": "ライチュウ（アローラのすがた）",
+    "nameEn": "Alolan Raichu",
+    "types": [
+      "でんき",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "sandshrew",
+    "dexNumber": 27,
+    "nameJa": "サンド",
+    "nameEn": "Sandshrew",
+    "types": [
+      "じめん"
+    ]
+  },
+  {
+    "id": "sandshrew-alola",
+    "dexNumber": 27,
+    "nameJa": "サンド（アローラのすがた）",
+    "nameEn": "Alolan Sandshrew",
+    "types": [
+      "こおり",
+      "はがね"
+    ]
+  },
+  {
+    "id": "sandslash",
+    "dexNumber": 28,
+    "nameJa": "サンドパン",
+    "nameEn": "Sandslash",
+    "types": [
+      "じめん"
+    ]
+  },
+  {
+    "id": "sandslash-alola",
+    "dexNumber": 28,
+    "nameJa": "サンドパン（アローラのすがた）",
+    "nameEn": "Alolan Sandslash",
+    "types": [
+      "こおり",
+      "はがね"
+    ]
+  },
+  {
+    "id": "clefairy",
+    "dexNumber": 35,
+    "nameJa": "ピッピ",
+    "nameEn": "Clefairy",
+    "types": [
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "clefable",
+    "dexNumber": 36,
+    "nameJa": "ピクシー",
+    "nameEn": "Clefable",
+    "types": [
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "vulpix",
+    "dexNumber": 37,
+    "nameJa": "ロコン",
+    "nameEn": "Vulpix",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "vulpix-alola",
+    "dexNumber": 37,
+    "nameJa": "ロコン（アローラのすがた）",
+    "nameEn": "Alolan Vulpix",
+    "types": [
+      "こおり"
+    ]
+  },
+  {
+    "id": "ninetales",
+    "dexNumber": 38,
+    "nameJa": "キュウコン",
+    "nameEn": "Ninetales",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "ninetales-alola",
+    "dexNumber": 38,
+    "nameJa": "キュウコン（アローラのすがた）",
+    "nameEn": "Alolan Ninetales",
+    "types": [
+      "こおり",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "jigglypuff",
+    "dexNumber": 39,
+    "nameJa": "プリン",
+    "nameEn": "Jigglypuff",
+    "types": [
+      "ノーマル",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "wigglytuff",
+    "dexNumber": 40,
+    "nameJa": "プクリン",
+    "nameEn": "Wigglytuff",
+    "types": [
+      "ノーマル",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "oddish",
+    "dexNumber": 43,
+    "nameJa": "ナゾノクサ",
+    "nameEn": "Oddish",
+    "types": [
+      "くさ",
+      "どく"
+    ]
+  },
+  {
+    "id": "gloom",
+    "dexNumber": 44,
+    "nameJa": "クサイハナ",
+    "nameEn": "Gloom",
+    "types": [
+      "くさ",
+      "どく"
+    ]
+  },
+  {
+    "id": "vileplume",
+    "dexNumber": 45,
+    "nameJa": "ラフレシア",
+    "nameEn": "Vileplume",
+    "types": [
+      "くさ",
+      "どく"
+    ]
+  },
+  {
+    "id": "venonat",
+    "dexNumber": 48,
+    "nameJa": "コンパン",
+    "nameEn": "Venonat",
+    "types": [
+      "むし",
+      "どく"
+    ]
+  },
+  {
+    "id": "venomoth",
+    "dexNumber": 49,
+    "nameJa": "モルフォン",
+    "nameEn": "Venomoth",
+    "types": [
+      "むし",
+      "どく"
+    ]
+  },
+  {
+    "id": "diglett",
+    "dexNumber": 50,
+    "nameJa": "ディグダ",
+    "nameEn": "Diglett",
+    "types": [
+      "じめん"
+    ]
+  },
+  {
+    "id": "diglett-alola",
+    "dexNumber": 50,
+    "nameJa": "ディグダ（アローラのすがた）",
+    "nameEn": "Alolan Diglett",
+    "types": [
+      "じめん",
+      "はがね"
+    ]
+  },
+  {
+    "id": "dugtrio",
+    "dexNumber": 51,
+    "nameJa": "ダグトリオ",
+    "nameEn": "Dugtrio",
+    "types": [
+      "じめん"
+    ]
+  },
+  {
+    "id": "dugtrio-alola",
+    "dexNumber": 51,
+    "nameJa": "ダグトリオ（アローラのすがた）",
+    "nameEn": "Alolan Dugtrio",
+    "types": [
+      "じめん",
+      "はがね"
+    ]
+  },
+  {
+    "id": "meowth",
+    "dexNumber": 52,
+    "nameJa": "ニャース",
+    "nameEn": "Meowth",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "meowth-alola",
+    "dexNumber": 52,
+    "nameJa": "ニャース（アローラのすがた）",
+    "nameEn": "Alolan Meowth",
+    "types": [
+      "あく"
+    ]
+  },
+  {
+    "id": "meowth-galar",
+    "dexNumber": 52,
+    "nameJa": "ニャース（ガラルのすがた）",
+    "nameEn": "Galarian Meowth",
+    "types": [
+      "はがね"
+    ]
+  },
+  {
+    "id": "persian",
+    "dexNumber": 53,
+    "nameJa": "ペルシアン",
+    "nameEn": "Persian",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "persian-alola",
+    "dexNumber": 53,
+    "nameJa": "ペルシアン（アローラのすがた）",
+    "nameEn": "Alolan Persian",
+    "types": [
+      "あく"
+    ]
+  },
+  {
+    "id": "psyduck",
+    "dexNumber": 54,
+    "nameJa": "コダック",
+    "nameEn": "Psyduck",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "golduck",
+    "dexNumber": 55,
+    "nameJa": "ゴルダック",
+    "nameEn": "Golduck",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "mankey",
+    "dexNumber": 56,
+    "nameJa": "マンキー",
+    "nameEn": "Mankey",
+    "types": [
+      "かくとう"
+    ]
+  },
+  {
+    "id": "primeape",
+    "dexNumber": 57,
+    "nameJa": "オコリザル",
+    "nameEn": "Primeape",
+    "types": [
+      "かくとう"
+    ]
+  },
+  {
+    "id": "growlithe",
+    "dexNumber": 58,
+    "nameJa": "ガーディ",
+    "nameEn": "Growlithe",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "growlithe-hisui",
+    "dexNumber": 58,
+    "nameJa": "ガーディ（ヒスイのすがた）",
+    "nameEn": "Hisuian Growlithe",
+    "types": [
+      "ほのお",
+      "いわ"
+    ]
+  },
+  {
+    "id": "arcanine",
+    "dexNumber": 59,
+    "nameJa": "ウインディ",
+    "nameEn": "Arcanine",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "arcanine-hisui",
+    "dexNumber": 59,
+    "nameJa": "ウインディ（ヒスイのすがた）",
+    "nameEn": "Hisuian Arcanine",
+    "types": [
+      "ほのお",
+      "いわ"
+    ]
+  },
+  {
+    "id": "poliwag",
+    "dexNumber": 60,
+    "nameJa": "ニョロモ",
+    "nameEn": "Poliwag",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "poliwhirl",
+    "dexNumber": 61,
+    "nameJa": "ニョロゾ",
+    "nameEn": "Poliwhirl",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "poliwrath",
+    "dexNumber": 62,
+    "nameJa": "ニョロボン",
+    "nameEn": "Poliwrath",
+    "types": [
+      "みず",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "bellsprout",
+    "dexNumber": 69,
+    "nameJa": "マダツボミ",
+    "nameEn": "Bellsprout",
+    "types": [
+      "くさ",
+      "どく"
+    ]
+  },
+  {
+    "id": "weepinbell",
+    "dexNumber": 70,
+    "nameJa": "ウツドン",
+    "nameEn": "Weepinbell",
+    "types": [
+      "くさ",
+      "どく"
+    ]
+  },
+  {
+    "id": "victreebel",
+    "dexNumber": 71,
+    "nameJa": "ウツボット",
+    "nameEn": "Victreebel",
+    "types": [
+      "くさ",
+      "どく"
+    ]
+  },
+  {
+    "id": "tentacool",
+    "dexNumber": 72,
+    "nameJa": "メノクラゲ",
+    "nameEn": "Tentacool",
+    "types": [
+      "みず",
+      "どく"
+    ]
+  },
+  {
+    "id": "tentacruel",
+    "dexNumber": 73,
+    "nameJa": "ドククラゲ",
+    "nameEn": "Tentacruel",
+    "types": [
+      "みず",
+      "どく"
+    ]
+  },
+  {
+    "id": "geodude",
+    "dexNumber": 74,
+    "nameJa": "イシツブテ",
+    "nameEn": "Geodude",
+    "types": [
+      "いわ",
+      "じめん"
+    ]
+  },
+  {
+    "id": "geodude-alola",
+    "dexNumber": 74,
+    "nameJa": "イシツブテ（アローラのすがた）",
+    "nameEn": "Alolan Geodude",
+    "types": [
+      "いわ",
+      "でんき"
+    ]
+  },
+  {
+    "id": "graveler",
+    "dexNumber": 75,
+    "nameJa": "ゴローン",
+    "nameEn": "Graveler",
+    "types": [
+      "いわ",
+      "じめん"
+    ]
+  },
+  {
+    "id": "graveler-alola",
+    "dexNumber": 75,
+    "nameJa": "ゴローン（アローラのすがた）",
+    "nameEn": "Alolan Graveler",
+    "types": [
+      "いわ",
+      "でんき"
+    ]
+  },
+  {
+    "id": "golem",
+    "dexNumber": 76,
+    "nameJa": "ゴローニャ",
+    "nameEn": "Golem",
+    "types": [
+      "いわ",
+      "じめん"
+    ]
+  },
+  {
+    "id": "golem-alola",
+    "dexNumber": 76,
+    "nameJa": "ゴローニャ（アローラのすがた）",
+    "nameEn": "Alolan Golem",
+    "types": [
+      "いわ",
+      "でんき"
+    ]
+  },
+  {
+    "id": "slowpoke",
+    "dexNumber": 79,
+    "nameJa": "ヤドン",
+    "nameEn": "Slowpoke",
+    "types": [
+      "みず",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "slowpoke-galar",
+    "dexNumber": 79,
+    "nameJa": "ヤドン（ガラルのすがた）",
+    "nameEn": "Galarian Slowpoke",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "slowbro",
+    "dexNumber": 80,
+    "nameJa": "ヤドラン",
+    "nameEn": "Slowbro",
+    "types": [
+      "みず",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "slowbro-galar",
+    "dexNumber": 80,
+    "nameJa": "ヤドラン（ガラルのすがた）",
+    "nameEn": "Galarian Slowbro",
+    "types": [
+      "どく",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "magnemite",
+    "dexNumber": 81,
+    "nameJa": "コイル",
+    "nameEn": "Magnemite",
+    "types": [
+      "でんき",
+      "はがね"
+    ]
+  },
+  {
+    "id": "magneton",
+    "dexNumber": 82,
+    "nameJa": "レアコイル",
+    "nameEn": "Magneton",
+    "types": [
+      "でんき",
+      "はがね"
+    ]
+  },
+  {
+    "id": "doduo",
+    "dexNumber": 84,
+    "nameJa": "ドードー",
+    "nameEn": "Doduo",
+    "types": [
+      "ノーマル",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "dodrio",
+    "dexNumber": 85,
+    "nameJa": "ドードリオ",
+    "nameEn": "Dodrio",
+    "types": [
+      "ノーマル",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "seel",
+    "dexNumber": 86,
+    "nameJa": "パウワウ",
+    "nameEn": "Seel",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "dewgong",
+    "dexNumber": 87,
+    "nameJa": "ジュゴン",
+    "nameEn": "Dewgong",
+    "types": [
+      "みず",
+      "こおり"
+    ]
+  },
+  {
+    "id": "grimer",
+    "dexNumber": 88,
+    "nameJa": "ベトベター",
+    "nameEn": "Grimer",
+    "types": [
+      "どく"
+    ]
+  },
+  {
+    "id": "grimer-alola",
+    "dexNumber": 88,
+    "nameJa": "ベトベター（アローラのすがた）",
+    "nameEn": "Alolan Grimer",
+    "types": [
+      "どく",
+      "あく"
+    ]
+  },
+  {
+    "id": "muk",
+    "dexNumber": 89,
+    "nameJa": "ベトベトン",
+    "nameEn": "Muk",
+    "types": [
+      "どく"
+    ]
+  },
+  {
+    "id": "muk-alola",
+    "dexNumber": 89,
+    "nameJa": "ベトベトン（アローラのすがた）",
+    "nameEn": "Alolan Muk",
+    "types": [
+      "どく",
+      "あく"
+    ]
+  },
+  {
+    "id": "shellder",
+    "dexNumber": 90,
+    "nameJa": "シェルダー",
+    "nameEn": "Shellder",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "cloyster",
+    "dexNumber": 91,
+    "nameJa": "パルシェン",
+    "nameEn": "Cloyster",
+    "types": [
+      "みず",
+      "こおり"
+    ]
+  },
+  {
+    "id": "gastly",
+    "dexNumber": 92,
+    "nameJa": "ゴース",
+    "nameEn": "Gastly",
+    "types": [
+      "ゴースト",
+      "どく"
+    ]
+  },
+  {
+    "id": "haunter",
+    "dexNumber": 93,
+    "nameJa": "ゴースト",
+    "nameEn": "Haunter",
+    "types": [
+      "ゴースト",
+      "どく"
+    ]
+  },
+  {
+    "id": "gengar",
+    "dexNumber": 94,
+    "nameJa": "ゲンガー",
+    "nameEn": "Gengar",
+    "types": [
+      "ゴースト",
+      "どく"
+    ]
+  },
+  {
+    "id": "drowzee",
+    "dexNumber": 96,
+    "nameJa": "スリープ",
+    "nameEn": "Drowzee",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "hypno",
+    "dexNumber": 97,
+    "nameJa": "スリーパー",
+    "nameEn": "Hypno",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "voltorb",
+    "dexNumber": 100,
+    "nameJa": "ビリリダマ",
+    "nameEn": "Voltorb",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "voltorb-hisui",
+    "dexNumber": 100,
+    "nameJa": "ビリリダマ（ヒスイのすがた）",
+    "nameEn": "Hisuian Voltorb",
+    "types": [
+      "でんき",
+      "くさ"
+    ]
+  },
+  {
+    "id": "electrode",
+    "dexNumber": 101,
+    "nameJa": "マルマイン",
+    "nameEn": "Electrode",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "electrode-hisui",
+    "dexNumber": 101,
+    "nameJa": "マルマイン（ヒスイのすがた）",
+    "nameEn": "Hisuian Electrode",
+    "types": [
+      "でんき",
+      "くさ"
+    ]
+  },
+  {
+    "id": "exeggcute",
+    "dexNumber": 102,
+    "nameJa": "タマタマ",
+    "nameEn": "Exeggcute",
+    "types": [
+      "くさ",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "exeggutor",
+    "dexNumber": 103,
+    "nameJa": "ナッシー",
+    "nameEn": "Exeggutor",
+    "types": [
+      "くさ",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "exeggutor-alola",
+    "dexNumber": 103,
+    "nameJa": "ナッシー（アローラのすがた）",
+    "nameEn": "Alolan Exeggutor",
+    "types": [
+      "くさ",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "hitmonlee",
+    "dexNumber": 106,
+    "nameJa": "サワムラー",
+    "nameEn": "Hitmonlee",
+    "types": [
+      "かくとう"
+    ]
+  },
+  {
+    "id": "hitmonchan",
+    "dexNumber": 107,
+    "nameJa": "エビワラー",
+    "nameEn": "Hitmonchan",
+    "types": [
+      "かくとう"
+    ]
+  },
+  {
+    "id": "koffing",
+    "dexNumber": 109,
+    "nameJa": "ドガース",
+    "nameEn": "Koffing",
+    "types": [
+      "どく"
+    ]
+  },
+  {
+    "id": "weezing",
+    "dexNumber": 110,
+    "nameJa": "マタドガス",
+    "nameEn": "Weezing",
+    "types": [
+      "どく"
+    ]
+  },
+  {
+    "id": "weezing-galar",
+    "dexNumber": 110,
+    "nameJa": "マタドガス（ガラルのすがた）",
+    "nameEn": "Galarian Weezing",
+    "types": [
+      "どく",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "rhyhorn",
+    "dexNumber": 111,
+    "nameJa": "サイホーン",
+    "nameEn": "Rhyhorn",
+    "types": [
+      "じめん",
+      "いわ"
+    ]
+  },
+  {
+    "id": "rhydon",
+    "dexNumber": 112,
+    "nameJa": "サイドン",
+    "nameEn": "Rhydon",
+    "types": [
+      "じめん",
+      "いわ"
+    ]
+  },
+  {
+    "id": "chansey",
+    "dexNumber": 113,
+    "nameJa": "ラッキー",
+    "nameEn": "Chansey",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "horsea",
+    "dexNumber": 116,
+    "nameJa": "タッツー",
+    "nameEn": "Horsea",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "seadra",
+    "dexNumber": 117,
+    "nameJa": "シードラ",
+    "nameEn": "Seadra",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "scyther",
+    "dexNumber": 123,
+    "nameJa": "ストライク",
+    "nameEn": "Scyther",
+    "types": [
+      "むし",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "electabuzz",
+    "dexNumber": 125,
+    "nameJa": "エレブー",
+    "nameEn": "Electabuzz",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "magmar",
+    "dexNumber": 126,
+    "nameJa": "ブーバー",
+    "nameEn": "Magmar",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "tauros",
+    "dexNumber": 128,
+    "nameJa": "ケンタロス",
+    "nameEn": "Tauros",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "tauros-paldea-combat-breed",
+    "dexNumber": 128,
+    "nameJa": "ケンタロス（パルデアのすがた・かくとう）",
+    "nameEn": "Paldean Tauros (Combat Breed)",
+    "types": [
+      "かくとう"
+    ]
+  },
+  {
+    "id": "tauros-paldea-blaze-breed",
+    "dexNumber": 128,
+    "nameJa": "ケンタロス（パルデアのすがた・かくとう・ほのお）",
+    "nameEn": "Paldean Tauros (Blaze Breed)",
+    "types": [
+      "かくとう",
+      "ほのお"
+    ]
+  },
+  {
+    "id": "tauros-paldea-aqua-breed",
+    "dexNumber": 128,
+    "nameJa": "ケンタロス（パルデアのすがた・かくとう・みず）",
+    "nameEn": "Paldean Tauros (Aqua Breed)",
+    "types": [
+      "かくとう",
+      "みず"
+    ]
+  },
+  {
+    "id": "magikarp",
+    "dexNumber": 129,
+    "nameJa": "コイキング",
+    "nameEn": "Magikarp",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "gyarados",
+    "dexNumber": 130,
+    "nameJa": "ギャラドス",
+    "nameEn": "Gyarados",
+    "types": [
+      "みず",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "lapras",
+    "dexNumber": 131,
+    "nameJa": "ラプラス",
+    "nameEn": "Lapras",
+    "types": [
+      "みず",
+      "こおり"
+    ]
+  },
+  {
+    "id": "ditto",
+    "dexNumber": 132,
+    "nameJa": "メタモン",
+    "nameEn": "Ditto",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "eevee",
+    "dexNumber": 133,
+    "nameJa": "イーブイ",
+    "nameEn": "Eevee",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "vaporeon",
+    "dexNumber": 134,
+    "nameJa": "シャワーズ",
+    "nameEn": "Vaporeon",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "jolteon",
+    "dexNumber": 135,
+    "nameJa": "サンダース",
+    "nameEn": "Jolteon",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "flareon",
+    "dexNumber": 136,
+    "nameJa": "ブースター",
+    "nameEn": "Flareon",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "porygon",
+    "dexNumber": 137,
+    "nameJa": "ポリゴン",
+    "nameEn": "Porygon",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "snorlax",
+    "dexNumber": 143,
+    "nameJa": "カビゴン",
+    "nameEn": "Snorlax",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "articuno",
+    "dexNumber": 144,
+    "nameJa": "フリーザー",
+    "nameEn": "Articuno",
+    "types": [
+      "こおり",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "articuno-galar",
+    "dexNumber": 144,
+    "nameJa": "フリーザー（ガラルのすがた）",
+    "nameEn": "Galarian Articuno",
+    "types": [
+      "エスパー",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "zapdos",
+    "dexNumber": 145,
+    "nameJa": "サンダー",
+    "nameEn": "Zapdos",
+    "types": [
+      "でんき",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "zapdos-galar",
+    "dexNumber": 145,
+    "nameJa": "サンダー（ガラルのすがた）",
+    "nameEn": "Galarian Zapdos",
+    "types": [
+      "かくとう",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "moltres",
+    "dexNumber": 146,
+    "nameJa": "ファイヤー",
+    "nameEn": "Moltres",
+    "types": [
+      "ほのお",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "moltres-galar",
+    "dexNumber": 146,
+    "nameJa": "ファイヤー（ガラルのすがた）",
+    "nameEn": "Galarian Moltres",
+    "types": [
+      "あく",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "dratini",
+    "dexNumber": 147,
+    "nameJa": "ミニリュウ",
+    "nameEn": "Dratini",
+    "types": [
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "dragonair",
+    "dexNumber": 148,
+    "nameJa": "ハクリュー",
+    "nameEn": "Dragonair",
+    "types": [
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "dragonite",
+    "dexNumber": 149,
+    "nameJa": "カイリュー",
+    "nameEn": "Dragonite",
+    "types": [
+      "ドラゴン",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "mewtwo",
+    "dexNumber": 150,
+    "nameJa": "ミュウツー",
+    "nameEn": "Mewtwo",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "mew",
+    "dexNumber": 151,
+    "nameJa": "ミュウ",
+    "nameEn": "Mew",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "chikorita",
+    "dexNumber": 152,
+    "nameJa": "チコリータ",
+    "nameEn": "Chikorita",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "bayleef",
+    "dexNumber": 153,
+    "nameJa": "ベイリーフ",
+    "nameEn": "Bayleef",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "meganium",
+    "dexNumber": 154,
+    "nameJa": "メガニウム",
+    "nameEn": "Meganium",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "cyndaquil",
+    "dexNumber": 155,
+    "nameJa": "ヒノアラシ",
+    "nameEn": "Cyndaquil",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "quilava",
+    "dexNumber": 156,
+    "nameJa": "マグマラシ",
+    "nameEn": "Quilava",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "typhlosion",
+    "dexNumber": 157,
+    "nameJa": "バクフーン",
+    "nameEn": "Typhlosion",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "typhlosion-hisui",
+    "dexNumber": 157,
+    "nameJa": "バクフーン（ヒスイのすがた）",
+    "nameEn": "Hisuian Typhlosion",
+    "types": [
+      "ほのお",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "totodile",
+    "dexNumber": 158,
+    "nameJa": "ワニノコ",
+    "nameEn": "Totodile",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "croconaw",
+    "dexNumber": 159,
+    "nameJa": "アリゲイツ",
+    "nameEn": "Croconaw",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "feraligatr",
+    "dexNumber": 160,
+    "nameJa": "オーダイル",
+    "nameEn": "Feraligatr",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "sentret",
+    "dexNumber": 161,
+    "nameJa": "オタチ",
+    "nameEn": "Sentret",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "furret",
+    "dexNumber": 162,
+    "nameJa": "オオタチ",
+    "nameEn": "Furret",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "hoothoot",
+    "dexNumber": 163,
+    "nameJa": "ホーホー",
+    "nameEn": "Hoothoot",
+    "types": [
+      "ノーマル",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "noctowl",
+    "dexNumber": 164,
+    "nameJa": "ヨルノズク",
+    "nameEn": "Noctowl",
+    "types": [
+      "ノーマル",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "spinarak",
+    "dexNumber": 167,
+    "nameJa": "イトマル",
+    "nameEn": "Spinarak",
+    "types": [
+      "むし",
+      "どく"
+    ]
+  },
+  {
+    "id": "ariados",
+    "dexNumber": 168,
+    "nameJa": "アリアドス",
+    "nameEn": "Ariados",
+    "types": [
+      "むし",
+      "どく"
+    ]
+  },
+  {
+    "id": "chinchou",
+    "dexNumber": 170,
+    "nameJa": "チョンチー",
+    "nameEn": "Chinchou",
+    "types": [
+      "みず",
+      "でんき"
+    ]
+  },
+  {
+    "id": "lanturn",
+    "dexNumber": 171,
+    "nameJa": "ランターン",
+    "nameEn": "Lanturn",
+    "types": [
+      "みず",
+      "でんき"
+    ]
+  },
+  {
+    "id": "pichu",
+    "dexNumber": 172,
+    "nameJa": "ピチュー",
+    "nameEn": "Pichu",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "cleffa",
+    "dexNumber": 173,
+    "nameJa": "ピィ",
+    "nameEn": "Cleffa",
+    "types": [
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "igglybuff",
+    "dexNumber": 174,
+    "nameJa": "ププリン",
+    "nameEn": "Igglybuff",
+    "types": [
+      "ノーマル",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "mareep",
+    "dexNumber": 179,
+    "nameJa": "メリープ",
+    "nameEn": "Mareep",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "flaaffy",
+    "dexNumber": 180,
+    "nameJa": "モココ",
+    "nameEn": "Flaaffy",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "ampharos",
+    "dexNumber": 181,
+    "nameJa": "デンリュウ",
+    "nameEn": "Ampharos",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "bellossom",
+    "dexNumber": 182,
+    "nameJa": "キレイハナ",
+    "nameEn": "Bellossom",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "marill",
+    "dexNumber": 183,
+    "nameJa": "マリル",
+    "nameEn": "Marill",
+    "types": [
+      "みず",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "azumarill",
+    "dexNumber": 184,
+    "nameJa": "マリルリ",
+    "nameEn": "Azumarill",
+    "types": [
+      "みず",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "sudowoodo",
+    "dexNumber": 185,
+    "nameJa": "ウソッキー",
+    "nameEn": "Sudowoodo",
+    "types": [
+      "いわ"
+    ]
+  },
+  {
+    "id": "politoed",
+    "dexNumber": 186,
+    "nameJa": "ニョロトノ",
+    "nameEn": "Politoed",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "hoppip",
+    "dexNumber": 187,
+    "nameJa": "ハネッコ",
+    "nameEn": "Hoppip",
+    "types": [
+      "くさ",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "skiploom",
+    "dexNumber": 188,
+    "nameJa": "ポポッコ",
+    "nameEn": "Skiploom",
+    "types": [
+      "くさ",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "jumpluff",
+    "dexNumber": 189,
+    "nameJa": "ワタッコ",
+    "nameEn": "Jumpluff",
+    "types": [
+      "くさ",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "aipom",
+    "dexNumber": 190,
+    "nameJa": "エイパム",
+    "nameEn": "Aipom",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "sunkern",
+    "dexNumber": 191,
+    "nameJa": "ヒマナッツ",
+    "nameEn": "Sunkern",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "sunflora",
+    "dexNumber": 192,
+    "nameJa": "キマワリ",
+    "nameEn": "Sunflora",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "yanma",
+    "dexNumber": 193,
+    "nameJa": "ヤンヤンマ",
+    "nameEn": "Yanma",
+    "types": [
+      "むし",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "wooper",
+    "dexNumber": 194,
+    "nameJa": "ウパー",
+    "nameEn": "Wooper",
+    "types": [
+      "みず",
+      "じめん"
+    ]
+  },
+  {
+    "id": "wooper-paldea",
+    "dexNumber": 194,
+    "nameJa": "ウパー（パルデアのすがた）",
+    "nameEn": "Paldean Wooper",
+    "types": [
+      "どく",
+      "じめん"
+    ]
+  },
+  {
+    "id": "quagsire",
+    "dexNumber": 195,
+    "nameJa": "ヌオー",
+    "nameEn": "Quagsire",
+    "types": [
+      "みず",
+      "じめん"
+    ]
+  },
+  {
+    "id": "espeon",
+    "dexNumber": 196,
+    "nameJa": "エーフィ",
+    "nameEn": "Espeon",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "umbreon",
+    "dexNumber": 197,
+    "nameJa": "ブラッキー",
+    "nameEn": "Umbreon",
+    "types": [
+      "あく"
+    ]
+  },
+  {
+    "id": "murkrow",
+    "dexNumber": 198,
+    "nameJa": "ヤミカラス",
+    "nameEn": "Murkrow",
+    "types": [
+      "あく",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "slowking",
+    "dexNumber": 199,
+    "nameJa": "ヤドキング",
+    "nameEn": "Slowking",
+    "types": [
+      "みず",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "slowking-galar",
+    "dexNumber": 199,
+    "nameJa": "ヤドキング（ガラルのすがた）",
+    "nameEn": "Galarian Slowking",
+    "types": [
+      "どく",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "misdreavus",
+    "dexNumber": 200,
+    "nameJa": "ムウマ",
+    "nameEn": "Misdreavus",
+    "types": [
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "girafarig",
+    "dexNumber": 203,
+    "nameJa": "キリンリキ",
+    "nameEn": "Girafarig",
+    "types": [
+      "ノーマル",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "pineco",
+    "dexNumber": 204,
+    "nameJa": "クヌギダマ",
+    "nameEn": "Pineco",
+    "types": [
+      "むし"
+    ]
+  },
+  {
+    "id": "forretress",
+    "dexNumber": 205,
+    "nameJa": "フォレトス",
+    "nameEn": "Forretress",
+    "types": [
+      "むし",
+      "はがね"
+    ]
+  },
+  {
+    "id": "dunsparce",
+    "dexNumber": 206,
+    "nameJa": "ノコッチ",
+    "nameEn": "Dunsparce",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "gligar",
+    "dexNumber": 207,
+    "nameJa": "グライガー",
+    "nameEn": "Gligar",
+    "types": [
+      "じめん",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "snubbull",
+    "dexNumber": 209,
+    "nameJa": "ブルー",
+    "nameEn": "Snubbull",
+    "types": [
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "granbull",
+    "dexNumber": 210,
+    "nameJa": "グランブル",
+    "nameEn": "Granbull",
+    "types": [
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "qwilfish",
+    "dexNumber": 211,
+    "nameJa": "ハリーセン",
+    "nameEn": "Qwilfish",
+    "types": [
+      "みず",
+      "どく"
+    ]
+  },
+  {
+    "id": "qwilfish-hisui",
+    "dexNumber": 211,
+    "nameJa": "ハリーセン（ヒスイのすがた）",
+    "nameEn": "Hisuian Qwilfish",
+    "types": [
+      "あく",
+      "どく"
+    ]
+  },
+  {
+    "id": "scizor",
+    "dexNumber": 212,
+    "nameJa": "ハッサム",
+    "nameEn": "Scizor",
+    "types": [
+      "むし",
+      "はがね"
+    ]
+  },
+  {
+    "id": "heracross",
+    "dexNumber": 214,
+    "nameJa": "ヘラクロス",
+    "nameEn": "Heracross",
+    "types": [
+      "むし",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "sneasel",
+    "dexNumber": 215,
+    "nameJa": "ニューラ",
+    "nameEn": "Sneasel",
+    "types": [
+      "あく",
+      "こおり"
+    ]
+  },
+  {
+    "id": "sneasel-hisui",
+    "dexNumber": 215,
+    "nameJa": "ニューラ（ヒスイのすがた）",
+    "nameEn": "Hisuian Sneasel",
+    "types": [
+      "かくとう",
+      "どく"
+    ]
+  },
+  {
+    "id": "teddiursa",
+    "dexNumber": 216,
+    "nameJa": "ヒメグマ",
+    "nameEn": "Teddiursa",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "ursaring",
+    "dexNumber": 217,
+    "nameJa": "リングマ",
+    "nameEn": "Ursaring",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "slugma",
+    "dexNumber": 218,
+    "nameJa": "マグマッグ",
+    "nameEn": "Slugma",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "magcargo",
+    "dexNumber": 219,
+    "nameJa": "マグカルゴ",
+    "nameEn": "Magcargo",
+    "types": [
+      "ほのお",
+      "いわ"
+    ]
+  },
+  {
+    "id": "swinub",
+    "dexNumber": 220,
+    "nameJa": "ウリムー",
+    "nameEn": "Swinub",
+    "types": [
+      "こおり",
+      "じめん"
+    ]
+  },
+  {
+    "id": "piloswine",
+    "dexNumber": 221,
+    "nameJa": "イノムー",
+    "nameEn": "Piloswine",
+    "types": [
+      "こおり",
+      "じめん"
+    ]
+  },
+  {
+    "id": "delibird",
+    "dexNumber": 225,
+    "nameJa": "デリバード",
+    "nameEn": "Delibird",
+    "types": [
+      "こおり",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "skarmory",
+    "dexNumber": 227,
+    "nameJa": "エアームド",
+    "nameEn": "Skarmory",
+    "types": [
+      "はがね",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "houndour",
+    "dexNumber": 228,
+    "nameJa": "デルビル",
+    "nameEn": "Houndour",
+    "types": [
+      "あく",
+      "ほのお"
+    ]
+  },
+  {
+    "id": "houndoom",
+    "dexNumber": 229,
+    "nameJa": "ヘルガー",
+    "nameEn": "Houndoom",
+    "types": [
+      "あく",
+      "ほのお"
+    ]
+  },
+  {
+    "id": "kingdra",
+    "dexNumber": 230,
+    "nameJa": "キングドラ",
+    "nameEn": "Kingdra",
+    "types": [
+      "みず",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "phanpy",
+    "dexNumber": 231,
+    "nameJa": "ゴマゾウ",
+    "nameEn": "Phanpy",
+    "types": [
+      "じめん"
+    ]
+  },
+  {
+    "id": "donphan",
+    "dexNumber": 232,
+    "nameJa": "ドンファン",
+    "nameEn": "Donphan",
+    "types": [
+      "じめん"
+    ]
+  },
+  {
+    "id": "porygon2",
+    "dexNumber": 233,
+    "nameJa": "ポリゴン２",
+    "nameEn": "Porygon2",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "stantler",
+    "dexNumber": 234,
+    "nameJa": "オドシシ",
+    "nameEn": "Stantler",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "smeargle",
+    "dexNumber": 235,
+    "nameJa": "ドーブル",
+    "nameEn": "Smeargle",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "tyrogue",
+    "dexNumber": 236,
+    "nameJa": "バルキー",
+    "nameEn": "Tyrogue",
+    "types": [
+      "かくとう"
+    ]
+  },
+  {
+    "id": "hitmontop",
+    "dexNumber": 237,
+    "nameJa": "カポエラー",
+    "nameEn": "Hitmontop",
+    "types": [
+      "かくとう"
+    ]
+  },
+  {
+    "id": "elekid",
+    "dexNumber": 239,
+    "nameJa": "エレキッド",
+    "nameEn": "Elekid",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "magby",
+    "dexNumber": 240,
+    "nameJa": "ブビィ",
+    "nameEn": "Magby",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "blissey",
+    "dexNumber": 242,
+    "nameJa": "ハピナス",
+    "nameEn": "Blissey",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "raikou",
+    "dexNumber": 243,
+    "nameJa": "ライコウ",
+    "nameEn": "Raikou",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "entei",
+    "dexNumber": 244,
+    "nameJa": "エンテイ",
+    "nameEn": "Entei",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "suicune",
+    "dexNumber": 245,
+    "nameJa": "スイクン",
+    "nameEn": "Suicune",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "larvitar",
+    "dexNumber": 246,
+    "nameJa": "ヨーギラス",
+    "nameEn": "Larvitar",
+    "types": [
+      "いわ",
+      "じめん"
+    ]
+  },
+  {
+    "id": "pupitar",
+    "dexNumber": 247,
+    "nameJa": "サナギラス",
+    "nameEn": "Pupitar",
+    "types": [
+      "いわ",
+      "じめん"
+    ]
+  },
+  {
+    "id": "tyranitar",
+    "dexNumber": 248,
+    "nameJa": "バンギラス",
+    "nameEn": "Tyranitar",
+    "types": [
+      "いわ",
+      "あく"
+    ]
+  },
+  {
+    "id": "lugia",
+    "dexNumber": 249,
+    "nameJa": "ルギア",
+    "nameEn": "Lugia",
+    "types": [
+      "エスパー",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "ho-oh",
+    "dexNumber": 250,
+    "nameJa": "ホウオウ",
+    "nameEn": "Ho-Oh",
+    "types": [
+      "ほのお",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "treecko",
+    "dexNumber": 252,
+    "nameJa": "キモリ",
+    "nameEn": "Treecko",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "grovyle",
+    "dexNumber": 253,
+    "nameJa": "ジュプトル",
+    "nameEn": "Grovyle",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "sceptile",
+    "dexNumber": 254,
+    "nameJa": "ジュカイン",
+    "nameEn": "Sceptile",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "torchic",
+    "dexNumber": 255,
+    "nameJa": "アチャモ",
+    "nameEn": "Torchic",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "combusken",
+    "dexNumber": 256,
+    "nameJa": "ワカシャモ",
+    "nameEn": "Combusken",
+    "types": [
+      "ほのお",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "blaziken",
+    "dexNumber": 257,
+    "nameJa": "バシャーモ",
+    "nameEn": "Blaziken",
+    "types": [
+      "ほのお",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "mudkip",
+    "dexNumber": 258,
+    "nameJa": "ミズゴロウ",
+    "nameEn": "Mudkip",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "marshtomp",
+    "dexNumber": 259,
+    "nameJa": "ヌマクロー",
+    "nameEn": "Marshtomp",
+    "types": [
+      "みず",
+      "じめん"
+    ]
+  },
+  {
+    "id": "swampert",
+    "dexNumber": 260,
+    "nameJa": "ラグラージ",
+    "nameEn": "Swampert",
+    "types": [
+      "みず",
+      "じめん"
+    ]
+  },
+  {
+    "id": "poochyena",
+    "dexNumber": 261,
+    "nameJa": "ポチエナ",
+    "nameEn": "Poochyena",
+    "types": [
+      "あく"
+    ]
+  },
+  {
+    "id": "mightyena",
+    "dexNumber": 262,
+    "nameJa": "グラエナ",
+    "nameEn": "Mightyena",
+    "types": [
+      "あく"
+    ]
+  },
+  {
+    "id": "lotad",
+    "dexNumber": 270,
+    "nameJa": "ハスボー",
+    "nameEn": "Lotad",
+    "types": [
+      "みず",
+      "くさ"
+    ]
+  },
+  {
+    "id": "lombre",
+    "dexNumber": 271,
+    "nameJa": "ハスブレロ",
+    "nameEn": "Lombre",
+    "types": [
+      "みず",
+      "くさ"
+    ]
+  },
+  {
+    "id": "ludicolo",
+    "dexNumber": 272,
+    "nameJa": "ルンパッパ",
+    "nameEn": "Ludicolo",
+    "types": [
+      "みず",
+      "くさ"
+    ]
+  },
+  {
+    "id": "seedot",
+    "dexNumber": 273,
+    "nameJa": "タネボー",
+    "nameEn": "Seedot",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "nuzleaf",
+    "dexNumber": 274,
+    "nameJa": "コノハナ",
+    "nameEn": "Nuzleaf",
+    "types": [
+      "くさ",
+      "あく"
+    ]
+  },
+  {
+    "id": "shiftry",
+    "dexNumber": 275,
+    "nameJa": "ダーテング",
+    "nameEn": "Shiftry",
+    "types": [
+      "くさ",
+      "あく"
+    ]
+  },
+  {
+    "id": "wingull",
+    "dexNumber": 278,
+    "nameJa": "キャモメ",
+    "nameEn": "Wingull",
+    "types": [
+      "みず",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "pelipper",
+    "dexNumber": 279,
+    "nameJa": "ペリッパー",
+    "nameEn": "Pelipper",
+    "types": [
+      "みず",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "ralts",
+    "dexNumber": 280,
+    "nameJa": "ラルトス",
+    "nameEn": "Ralts",
+    "types": [
+      "エスパー",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "kirlia",
+    "dexNumber": 281,
+    "nameJa": "キルリア",
+    "nameEn": "Kirlia",
+    "types": [
+      "エスパー",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "gardevoir",
+    "dexNumber": 282,
+    "nameJa": "サーナイト",
+    "nameEn": "Gardevoir",
+    "types": [
+      "エスパー",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "surskit",
+    "dexNumber": 283,
+    "nameJa": "アメタマ",
+    "nameEn": "Surskit",
+    "types": [
+      "むし",
+      "みず"
+    ]
+  },
+  {
+    "id": "masquerain",
+    "dexNumber": 284,
+    "nameJa": "アメモース",
+    "nameEn": "Masquerain",
+    "types": [
+      "むし",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "shroomish",
+    "dexNumber": 285,
+    "nameJa": "キノココ",
+    "nameEn": "Shroomish",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "breloom",
+    "dexNumber": 286,
+    "nameJa": "キノガッサ",
+    "nameEn": "Breloom",
+    "types": [
+      "くさ",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "slakoth",
+    "dexNumber": 287,
+    "nameJa": "ナマケロ",
+    "nameEn": "Slakoth",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "vigoroth",
+    "dexNumber": 288,
+    "nameJa": "ヤルキモノ",
+    "nameEn": "Vigoroth",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "slaking",
+    "dexNumber": 289,
+    "nameJa": "ケッキング",
+    "nameEn": "Slaking",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "makuhita",
+    "dexNumber": 296,
+    "nameJa": "マクノシタ",
+    "nameEn": "Makuhita",
+    "types": [
+      "かくとう"
+    ]
+  },
+  {
+    "id": "hariyama",
+    "dexNumber": 297,
+    "nameJa": "ハリテヤマ",
+    "nameEn": "Hariyama",
+    "types": [
+      "かくとう"
+    ]
+  },
+  {
+    "id": "azurill",
+    "dexNumber": 298,
+    "nameJa": "ルリリ",
+    "nameEn": "Azurill",
+    "types": [
+      "ノーマル",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "nosepass",
+    "dexNumber": 299,
+    "nameJa": "ノズパス",
+    "nameEn": "Nosepass",
+    "types": [
+      "いわ"
+    ]
+  },
+  {
+    "id": "sableye",
+    "dexNumber": 302,
+    "nameJa": "ヤミラミ",
+    "nameEn": "Sableye",
+    "types": [
+      "あく",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "meditite",
+    "dexNumber": 307,
+    "nameJa": "アサナン",
+    "nameEn": "Meditite",
+    "types": [
+      "かくとう",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "medicham",
+    "dexNumber": 308,
+    "nameJa": "チャーレム",
+    "nameEn": "Medicham",
+    "types": [
+      "かくとう",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "plusle",
+    "dexNumber": 311,
+    "nameJa": "プラスル",
+    "nameEn": "Plusle",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "minun",
+    "dexNumber": 312,
+    "nameJa": "マイナン",
+    "nameEn": "Minun",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "volbeat",
+    "dexNumber": 313,
+    "nameJa": "バルビート",
+    "nameEn": "Volbeat",
+    "types": [
+      "むし"
+    ]
+  },
+  {
+    "id": "illumise",
+    "dexNumber": 314,
+    "nameJa": "イルミーゼ",
+    "nameEn": "Illumise",
+    "types": [
+      "むし"
+    ]
+  },
+  {
+    "id": "gulpin",
+    "dexNumber": 316,
+    "nameJa": "ゴクリン",
+    "nameEn": "Gulpin",
+    "types": [
+      "どく"
+    ]
+  },
+  {
+    "id": "swalot",
+    "dexNumber": 317,
+    "nameJa": "マルノーム",
+    "nameEn": "Swalot",
+    "types": [
+      "どく"
+    ]
+  },
+  {
+    "id": "numel",
+    "dexNumber": 322,
+    "nameJa": "ドンメル",
+    "nameEn": "Numel",
+    "types": [
+      "ほのお",
+      "じめん"
+    ]
+  },
+  {
+    "id": "camerupt",
+    "dexNumber": 323,
+    "nameJa": "バクーダ",
+    "nameEn": "Camerupt",
+    "types": [
+      "ほのお",
+      "じめん"
+    ]
+  },
+  {
+    "id": "torkoal",
+    "dexNumber": 324,
+    "nameJa": "コータス",
+    "nameEn": "Torkoal",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "spoink",
+    "dexNumber": 325,
+    "nameJa": "バネブー",
+    "nameEn": "Spoink",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "grumpig",
+    "dexNumber": 326,
+    "nameJa": "ブーピッグ",
+    "nameEn": "Grumpig",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "trapinch",
+    "dexNumber": 328,
+    "nameJa": "ナックラー",
+    "nameEn": "Trapinch",
+    "types": [
+      "じめん"
+    ]
+  },
+  {
+    "id": "vibrava",
+    "dexNumber": 329,
+    "nameJa": "ビブラーバ",
+    "nameEn": "Vibrava",
+    "types": [
+      "じめん",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "flygon",
+    "dexNumber": 330,
+    "nameJa": "フライゴン",
+    "nameEn": "Flygon",
+    "types": [
+      "じめん",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "cacnea",
+    "dexNumber": 331,
+    "nameJa": "サボネア",
+    "nameEn": "Cacnea",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "cacturne",
+    "dexNumber": 332,
+    "nameJa": "ノクタス",
+    "nameEn": "Cacturne",
+    "types": [
+      "くさ",
+      "あく"
+    ]
+  },
+  {
+    "id": "swablu",
+    "dexNumber": 333,
+    "nameJa": "チルット",
+    "nameEn": "Swablu",
+    "types": [
+      "ノーマル",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "altaria",
+    "dexNumber": 334,
+    "nameJa": "チルタリス",
+    "nameEn": "Altaria",
+    "types": [
+      "ドラゴン",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "zangoose",
+    "dexNumber": 335,
+    "nameJa": "ザングース",
+    "nameEn": "Zangoose",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "seviper",
+    "dexNumber": 336,
+    "nameJa": "ハブネーク",
+    "nameEn": "Seviper",
+    "types": [
+      "どく"
+    ]
+  },
+  {
+    "id": "barboach",
+    "dexNumber": 339,
+    "nameJa": "ドジョッチ",
+    "nameEn": "Barboach",
+    "types": [
+      "みず",
+      "じめん"
+    ]
+  },
+  {
+    "id": "whiscash",
+    "dexNumber": 340,
+    "nameJa": "ナマズン",
+    "nameEn": "Whiscash",
+    "types": [
+      "みず",
+      "じめん"
+    ]
+  },
+  {
+    "id": "corphish",
+    "dexNumber": 341,
+    "nameJa": "ヘイガニ",
+    "nameEn": "Corphish",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "crawdaunt",
+    "dexNumber": 342,
+    "nameJa": "シザリガー",
+    "nameEn": "Crawdaunt",
+    "types": [
+      "みず",
+      "あく"
+    ]
+  },
+  {
+    "id": "feebas",
+    "dexNumber": 349,
+    "nameJa": "ヒンバス",
+    "nameEn": "Feebas",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "milotic",
+    "dexNumber": 350,
+    "nameJa": "ミロカロス",
+    "nameEn": "Milotic",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "shuppet",
+    "dexNumber": 353,
+    "nameJa": "カゲボウズ",
+    "nameEn": "Shuppet",
+    "types": [
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "banette",
+    "dexNumber": 354,
+    "nameJa": "ジュペッタ",
+    "nameEn": "Banette",
+    "types": [
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "duskull",
+    "dexNumber": 355,
+    "nameJa": "ヨマワル",
+    "nameEn": "Duskull",
+    "types": [
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "dusclops",
+    "dexNumber": 356,
+    "nameJa": "サマヨール",
+    "nameEn": "Dusclops",
+    "types": [
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "tropius",
+    "dexNumber": 357,
+    "nameJa": "トロピウス",
+    "nameEn": "Tropius",
+    "types": [
+      "くさ",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "chimecho",
+    "dexNumber": 358,
+    "nameJa": "チリーン",
+    "nameEn": "Chimecho",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "snorunt",
+    "dexNumber": 361,
+    "nameJa": "ユキワラシ",
+    "nameEn": "Snorunt",
+    "types": [
+      "こおり"
+    ]
+  },
+  {
+    "id": "glalie",
+    "dexNumber": 362,
+    "nameJa": "オニゴーリ",
+    "nameEn": "Glalie",
+    "types": [
+      "こおり"
+    ]
+  },
+  {
+    "id": "luvdisc",
+    "dexNumber": 370,
+    "nameJa": "ラブカス",
+    "nameEn": "Luvdisc",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "bagon",
+    "dexNumber": 371,
+    "nameJa": "タツベイ",
+    "nameEn": "Bagon",
+    "types": [
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "shelgon",
+    "dexNumber": 372,
+    "nameJa": "コモルー",
+    "nameEn": "Shelgon",
+    "types": [
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "salamence",
+    "dexNumber": 373,
+    "nameJa": "ボーマンダ",
+    "nameEn": "Salamence",
+    "types": [
+      "ドラゴン",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "beldum",
+    "dexNumber": 374,
+    "nameJa": "ダンバル",
+    "nameEn": "Beldum",
+    "types": [
+      "はがね",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "metang",
+    "dexNumber": 375,
+    "nameJa": "メタング",
+    "nameEn": "Metang",
+    "types": [
+      "はがね",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "metagross",
+    "dexNumber": 376,
+    "nameJa": "メタグロス",
+    "nameEn": "Metagross",
+    "types": [
+      "はがね",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "regirock",
+    "dexNumber": 377,
+    "nameJa": "レジロック",
+    "nameEn": "Regirock",
+    "types": [
+      "いわ"
+    ]
+  },
+  {
+    "id": "regice",
+    "dexNumber": 378,
+    "nameJa": "レジアイス",
+    "nameEn": "Regice",
+    "types": [
+      "こおり"
+    ]
+  },
+  {
+    "id": "registeel",
+    "dexNumber": 379,
+    "nameJa": "レジスチル",
+    "nameEn": "Registeel",
+    "types": [
+      "はがね"
+    ]
+  },
+  {
+    "id": "latias",
+    "dexNumber": 380,
+    "nameJa": "ラティアス",
+    "nameEn": "Latias",
+    "types": [
+      "ドラゴン",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "latios",
+    "dexNumber": 381,
+    "nameJa": "ラティオス",
+    "nameEn": "Latios",
+    "types": [
+      "ドラゴン",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "kyogre",
+    "dexNumber": 382,
+    "nameJa": "カイオーガ",
+    "nameEn": "Kyogre",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "groudon",
+    "dexNumber": 383,
+    "nameJa": "グラードン",
+    "nameEn": "Groudon",
+    "types": [
+      "じめん"
+    ]
+  },
+  {
+    "id": "rayquaza",
+    "dexNumber": 384,
+    "nameJa": "レックウザ",
+    "nameEn": "Rayquaza",
+    "types": [
+      "ドラゴン",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "jirachi",
+    "dexNumber": 385,
+    "nameJa": "ジラーチ",
+    "nameEn": "Jirachi",
+    "types": [
+      "はがね",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "deoxys-normal",
+    "dexNumber": 386,
+    "nameJa": "デオキシス",
+    "nameEn": "Deoxys",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "deoxys-attack",
+    "dexNumber": 386,
+    "nameJa": "デオキシス（アタックフォルム）",
+    "nameEn": "Attack Deoxys",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "deoxys-defense",
+    "dexNumber": 386,
+    "nameJa": "デオキシス（ディフェンスフォルム）",
+    "nameEn": "Defense Deoxys",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "deoxys-speed",
+    "dexNumber": 386,
+    "nameJa": "デオキシス（スピードフォルム）",
+    "nameEn": "Speed Deoxys",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "turtwig",
+    "dexNumber": 387,
+    "nameJa": "ナエトル",
+    "nameEn": "Turtwig",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "grotle",
+    "dexNumber": 388,
+    "nameJa": "ハヤシガメ",
+    "nameEn": "Grotle",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "torterra",
+    "dexNumber": 389,
+    "nameJa": "ドダイトス",
+    "nameEn": "Torterra",
+    "types": [
+      "くさ",
+      "じめん"
+    ]
+  },
+  {
+    "id": "chimchar",
+    "dexNumber": 390,
+    "nameJa": "ヒコザル",
+    "nameEn": "Chimchar",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "monferno",
+    "dexNumber": 391,
+    "nameJa": "モウカザル",
+    "nameEn": "Monferno",
+    "types": [
+      "ほのお",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "infernape",
+    "dexNumber": 392,
+    "nameJa": "ゴウカザル",
+    "nameEn": "Infernape",
+    "types": [
+      "ほのお",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "piplup",
+    "dexNumber": 393,
+    "nameJa": "ポッチャマ",
+    "nameEn": "Piplup",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "prinplup",
+    "dexNumber": 394,
+    "nameJa": "ポッタイシ",
+    "nameEn": "Prinplup",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "empoleon",
+    "dexNumber": 395,
+    "nameJa": "エンペルト",
+    "nameEn": "Empoleon",
+    "types": [
+      "みず",
+      "はがね"
+    ]
+  },
+  {
+    "id": "starly",
+    "dexNumber": 396,
+    "nameJa": "ムックル",
+    "nameEn": "Starly",
+    "types": [
+      "ノーマル",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "staravia",
+    "dexNumber": 397,
+    "nameJa": "ムクバード",
+    "nameEn": "Staravia",
+    "types": [
+      "ノーマル",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "staraptor",
+    "dexNumber": 398,
+    "nameJa": "ムクホーク",
+    "nameEn": "Staraptor",
+    "types": [
+      "ノーマル",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "kricketot",
+    "dexNumber": 401,
+    "nameJa": "コロボーシ",
+    "nameEn": "Kricketot",
+    "types": [
+      "むし"
+    ]
+  },
+  {
+    "id": "kricketune",
+    "dexNumber": 402,
+    "nameJa": "コロトック",
+    "nameEn": "Kricketune",
+    "types": [
+      "むし"
+    ]
+  },
+  {
+    "id": "shinx",
+    "dexNumber": 403,
+    "nameJa": "コリンク",
+    "nameEn": "Shinx",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "luxio",
+    "dexNumber": 404,
+    "nameJa": "ルクシオ",
+    "nameEn": "Luxio",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "luxray",
+    "dexNumber": 405,
+    "nameJa": "レントラー",
+    "nameEn": "Luxray",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "cranidos",
+    "dexNumber": 408,
+    "nameJa": "ズガイドス",
+    "nameEn": "Cranidos",
+    "types": [
+      "いわ"
+    ]
+  },
+  {
+    "id": "rampardos",
+    "dexNumber": 409,
+    "nameJa": "ラムパルド",
+    "nameEn": "Rampardos",
+    "types": [
+      "いわ"
+    ]
+  },
+  {
+    "id": "shieldon",
+    "dexNumber": 410,
+    "nameJa": "タテトプス",
+    "nameEn": "Shieldon",
+    "types": [
+      "いわ",
+      "はがね"
+    ]
+  },
+  {
+    "id": "bastiodon",
+    "dexNumber": 411,
+    "nameJa": "トリデプス",
+    "nameEn": "Bastiodon",
+    "types": [
+      "いわ",
+      "はがね"
+    ]
+  },
+  {
+    "id": "combee",
+    "dexNumber": 415,
+    "nameJa": "ミツハニー",
+    "nameEn": "Combee",
+    "types": [
+      "むし",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "vespiquen",
+    "dexNumber": 416,
+    "nameJa": "ビークイン",
+    "nameEn": "Vespiquen",
+    "types": [
+      "むし",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "pachirisu",
+    "dexNumber": 417,
+    "nameJa": "パチリス",
+    "nameEn": "Pachirisu",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "buizel",
+    "dexNumber": 418,
+    "nameJa": "ブイゼル",
+    "nameEn": "Buizel",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "floatzel",
+    "dexNumber": 419,
+    "nameJa": "フローゼル",
+    "nameEn": "Floatzel",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "shellos",
+    "dexNumber": 422,
+    "nameJa": "カラナクシ",
+    "nameEn": "Shellos",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "gastrodon",
+    "dexNumber": 423,
+    "nameJa": "トリトドン",
+    "nameEn": "Gastrodon",
+    "types": [
+      "みず",
+      "じめん"
+    ]
+  },
+  {
+    "id": "ambipom",
+    "dexNumber": 424,
+    "nameJa": "エテボース",
+    "nameEn": "Ambipom",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "drifloon",
+    "dexNumber": 425,
+    "nameJa": "フワンテ",
+    "nameEn": "Drifloon",
+    "types": [
+      "ゴースト",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "drifblim",
+    "dexNumber": 426,
+    "nameJa": "フワライド",
+    "nameEn": "Drifblim",
+    "types": [
+      "ゴースト",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "mismagius",
+    "dexNumber": 429,
+    "nameJa": "ムウマージ",
+    "nameEn": "Mismagius",
+    "types": [
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "honchkrow",
+    "dexNumber": 430,
+    "nameJa": "ドンカラス",
+    "nameEn": "Honchkrow",
+    "types": [
+      "あく",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "chingling",
+    "dexNumber": 433,
+    "nameJa": "リーシャン",
+    "nameEn": "Chingling",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "stunky",
+    "dexNumber": 434,
+    "nameJa": "スカンプー",
+    "nameEn": "Stunky",
+    "types": [
+      "どく",
+      "あく"
+    ]
+  },
+  {
+    "id": "skuntank",
+    "dexNumber": 435,
+    "nameJa": "スカタンク",
+    "nameEn": "Skuntank",
+    "types": [
+      "どく",
+      "あく"
+    ]
+  },
+  {
+    "id": "bronzor",
+    "dexNumber": 436,
+    "nameJa": "ドーミラー",
+    "nameEn": "Bronzor",
+    "types": [
+      "はがね",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "bronzong",
+    "dexNumber": 437,
+    "nameJa": "ドータクン",
+    "nameEn": "Bronzong",
+    "types": [
+      "はがね",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "bonsly",
+    "dexNumber": 438,
+    "nameJa": "ウソハチ",
+    "nameEn": "Bonsly",
+    "types": [
+      "いわ"
+    ]
+  },
+  {
+    "id": "happiny",
+    "dexNumber": 440,
+    "nameJa": "ピンプク",
+    "nameEn": "Happiny",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "spiritomb",
+    "dexNumber": 442,
+    "nameJa": "ミカルゲ",
+    "nameEn": "Spiritomb",
+    "types": [
+      "ゴースト",
+      "あく"
+    ]
+  },
+  {
+    "id": "gible",
+    "dexNumber": 443,
+    "nameJa": "フカマル",
+    "nameEn": "Gible",
+    "types": [
+      "ドラゴン",
+      "じめん"
+    ]
+  },
+  {
+    "id": "gabite",
+    "dexNumber": 444,
+    "nameJa": "ガバイト",
+    "nameEn": "Gabite",
+    "types": [
+      "ドラゴン",
+      "じめん"
+    ]
+  },
+  {
+    "id": "garchomp",
+    "dexNumber": 445,
+    "nameJa": "ガブリアス",
+    "nameEn": "Garchomp",
+    "types": [
+      "ドラゴン",
+      "じめん"
+    ]
+  },
+  {
+    "id": "munchlax",
+    "dexNumber": 446,
+    "nameJa": "ゴンベ",
+    "nameEn": "Munchlax",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "riolu",
+    "dexNumber": 447,
+    "nameJa": "リオル",
+    "nameEn": "Riolu",
+    "types": [
+      "かくとう"
+    ]
+  },
+  {
+    "id": "lucario",
+    "dexNumber": 448,
+    "nameJa": "ルカリオ",
+    "nameEn": "Lucario",
+    "types": [
+      "かくとう",
+      "はがね"
+    ]
+  },
+  {
+    "id": "hippopotas",
+    "dexNumber": 449,
+    "nameJa": "ヒポポタス",
+    "nameEn": "Hippopotas",
+    "types": [
+      "じめん"
+    ]
+  },
+  {
+    "id": "hippowdon",
+    "dexNumber": 450,
+    "nameJa": "カバルドン",
+    "nameEn": "Hippowdon",
+    "types": [
+      "じめん"
+    ]
+  },
+  {
+    "id": "croagunk",
+    "dexNumber": 453,
+    "nameJa": "グレッグル",
+    "nameEn": "Croagunk",
+    "types": [
+      "どく",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "toxicroak",
+    "dexNumber": 454,
+    "nameJa": "ドクロッグ",
+    "nameEn": "Toxicroak",
+    "types": [
+      "どく",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "finneon",
+    "dexNumber": 456,
+    "nameJa": "ケイコウオ",
+    "nameEn": "Finneon",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "lumineon",
+    "dexNumber": 457,
+    "nameJa": "ネオラント",
+    "nameEn": "Lumineon",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "snover",
+    "dexNumber": 459,
+    "nameJa": "ユキカブリ",
+    "nameEn": "Snover",
+    "types": [
+      "くさ",
+      "こおり"
+    ]
+  },
+  {
+    "id": "abomasnow",
+    "dexNumber": 460,
+    "nameJa": "ユキノオー",
+    "nameEn": "Abomasnow",
+    "types": [
+      "くさ",
+      "こおり"
+    ]
+  },
+  {
+    "id": "weavile",
+    "dexNumber": 461,
+    "nameJa": "マニューラ",
+    "nameEn": "Weavile",
+    "types": [
+      "あく",
+      "こおり"
+    ]
+  },
+  {
+    "id": "magnezone",
+    "dexNumber": 462,
+    "nameJa": "ジバコイル",
+    "nameEn": "Magnezone",
+    "types": [
+      "でんき",
+      "はがね"
+    ]
+  },
+  {
+    "id": "rhyperior",
+    "dexNumber": 464,
+    "nameJa": "ドサイドン",
+    "nameEn": "Rhyperior",
+    "types": [
+      "じめん",
+      "いわ"
+    ]
+  },
+  {
+    "id": "electivire",
+    "dexNumber": 466,
+    "nameJa": "エレキブル",
+    "nameEn": "Electivire",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "magmortar",
+    "dexNumber": 467,
+    "nameJa": "ブーバーン",
+    "nameEn": "Magmortar",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "yanmega",
+    "dexNumber": 469,
+    "nameJa": "メガヤンマ",
+    "nameEn": "Yanmega",
+    "types": [
+      "むし",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "leafeon",
+    "dexNumber": 470,
+    "nameJa": "リーフィア",
+    "nameEn": "Leafeon",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "glaceon",
+    "dexNumber": 471,
+    "nameJa": "グレイシア",
+    "nameEn": "Glaceon",
+    "types": [
+      "こおり"
+    ]
+  },
+  {
+    "id": "gliscor",
+    "dexNumber": 472,
+    "nameJa": "グライオン",
+    "nameEn": "Gliscor",
+    "types": [
+      "じめん",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "mamoswine",
+    "dexNumber": 473,
+    "nameJa": "マンムー",
+    "nameEn": "Mamoswine",
+    "types": [
+      "こおり",
+      "じめん"
+    ]
+  },
+  {
+    "id": "porygon-z",
+    "dexNumber": 474,
+    "nameJa": "ポリゴンＺ",
+    "nameEn": "Porygon-Z",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "gallade",
+    "dexNumber": 475,
+    "nameJa": "エルレイド",
+    "nameEn": "Gallade",
+    "types": [
+      "エスパー",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "probopass",
+    "dexNumber": 476,
+    "nameJa": "ダイノーズ",
+    "nameEn": "Probopass",
+    "types": [
+      "いわ",
+      "はがね"
+    ]
+  },
+  {
+    "id": "dusknoir",
+    "dexNumber": 477,
+    "nameJa": "ヨノワール",
+    "nameEn": "Dusknoir",
+    "types": [
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "froslass",
+    "dexNumber": 478,
+    "nameJa": "ユキメノコ",
+    "nameEn": "Froslass",
+    "types": [
+      "こおり",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "rotom",
+    "dexNumber": 479,
+    "nameJa": "ロトム",
+    "nameEn": "Rotom",
+    "types": [
+      "でんき",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "rotom-heat",
+    "dexNumber": 479,
+    "nameJa": "ロトム（ヒートロトム）",
+    "nameEn": "Heat Rotom",
+    "types": [
+      "でんき",
+      "ほのお"
+    ]
+  },
+  {
+    "id": "rotom-wash",
+    "dexNumber": 479,
+    "nameJa": "ロトム（ウォッシュロトム）",
+    "nameEn": "Wash Rotom",
+    "types": [
+      "でんき",
+      "みず"
+    ]
+  },
+  {
+    "id": "rotom-frost",
+    "dexNumber": 479,
+    "nameJa": "ロトム（フロストロトム）",
+    "nameEn": "Frost Rotom",
+    "types": [
+      "でんき",
+      "こおり"
+    ]
+  },
+  {
+    "id": "rotom-fan",
+    "dexNumber": 479,
+    "nameJa": "ロトム（スピンロトム）",
+    "nameEn": "Fan Rotom",
+    "types": [
+      "でんき",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "rotom-mow",
+    "dexNumber": 479,
+    "nameJa": "ロトム（カットロトム）",
+    "nameEn": "Mow Rotom",
+    "types": [
+      "でんき",
+      "くさ"
+    ]
+  },
+  {
+    "id": "uxie",
+    "dexNumber": 480,
+    "nameJa": "ユクシー",
+    "nameEn": "Uxie",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "mesprit",
+    "dexNumber": 481,
+    "nameJa": "エムリット",
+    "nameEn": "Mesprit",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "azelf",
+    "dexNumber": 482,
+    "nameJa": "アグノム",
+    "nameEn": "Azelf",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "dialga",
+    "dexNumber": 483,
+    "nameJa": "ディアルガ",
+    "nameEn": "Dialga",
+    "types": [
+      "はがね",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "dialga-origin",
+    "dexNumber": 483,
+    "nameJa": "ディアルガ（オリジンフォルム）",
+    "nameEn": "Origin Dialga",
+    "types": [
+      "はがね",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "palkia",
+    "dexNumber": 484,
+    "nameJa": "パルキア",
+    "nameEn": "Palkia",
+    "types": [
+      "みず",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "palkia-origin",
+    "dexNumber": 484,
+    "nameJa": "パルキア（オリジンフォルム）",
+    "nameEn": "Origin Palkia",
+    "types": [
+      "みず",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "heatran",
+    "dexNumber": 485,
+    "nameJa": "ヒードラン",
+    "nameEn": "Heatran",
+    "types": [
+      "ほのお",
+      "はがね"
+    ]
+  },
+  {
+    "id": "regigigas",
+    "dexNumber": 486,
+    "nameJa": "レジギガス",
+    "nameEn": "Regigigas",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "giratina-altered",
+    "dexNumber": 487,
+    "nameJa": "ギラティナ",
+    "nameEn": "Giratina",
+    "types": [
+      "ゴースト",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "giratina-origin",
+    "dexNumber": 487,
+    "nameJa": "ギラティナ（オリジンフォルム）",
+    "nameEn": "Origin Giratina",
+    "types": [
+      "ゴースト",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "cresselia",
+    "dexNumber": 488,
+    "nameJa": "クレセリア",
+    "nameEn": "Cresselia",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "phione",
+    "dexNumber": 489,
+    "nameJa": "フィオネ",
+    "nameEn": "Phione",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "manaphy",
+    "dexNumber": 490,
+    "nameJa": "マナフィ",
+    "nameEn": "Manaphy",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "darkrai",
+    "dexNumber": 491,
+    "nameJa": "ダークライ",
+    "nameEn": "Darkrai",
+    "types": [
+      "あく"
+    ]
+  },
+  {
+    "id": "shaymin-land",
+    "dexNumber": 492,
+    "nameJa": "シェイミ",
+    "nameEn": "Shaymin",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "shaymin-sky",
+    "dexNumber": 492,
+    "nameJa": "シェイミ（スカイフォルム）",
+    "nameEn": "Sky Shaymin",
+    "types": [
+      "くさ",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "arceus",
+    "dexNumber": 493,
+    "nameJa": "アルセウス",
+    "nameEn": "Arceus",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "snivy",
+    "dexNumber": 495,
+    "nameJa": "ツタージャ",
+    "nameEn": "Snivy",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "servine",
+    "dexNumber": 496,
+    "nameJa": "ジャノビー",
+    "nameEn": "Servine",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "serperior",
+    "dexNumber": 497,
+    "nameJa": "ジャローダ",
+    "nameEn": "Serperior",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "tepig",
+    "dexNumber": 498,
+    "nameJa": "ポカブ",
+    "nameEn": "Tepig",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "pignite",
+    "dexNumber": 499,
+    "nameJa": "チャオブー",
+    "nameEn": "Pignite",
+    "types": [
+      "ほのお",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "emboar",
+    "dexNumber": 500,
+    "nameJa": "エンブオー",
+    "nameEn": "Emboar",
+    "types": [
+      "ほのお",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "oshawott",
+    "dexNumber": 501,
+    "nameJa": "ミジュマル",
+    "nameEn": "Oshawott",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "dewott",
+    "dexNumber": 502,
+    "nameJa": "フタチマル",
+    "nameEn": "Dewott",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "samurott",
+    "dexNumber": 503,
+    "nameJa": "ダイケンキ",
+    "nameEn": "Samurott",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "samurott-hisui",
+    "dexNumber": 503,
+    "nameJa": "ダイケンキ（ヒスイのすがた）",
+    "nameEn": "Hisuian Samurott",
+    "types": [
+      "みず",
+      "あく"
+    ]
+  },
+  {
+    "id": "blitzle",
+    "dexNumber": 522,
+    "nameJa": "シママ",
+    "nameEn": "Blitzle",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "zebstrika",
+    "dexNumber": 523,
+    "nameJa": "ゼブライカ",
+    "nameEn": "Zebstrika",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "drilbur",
+    "dexNumber": 529,
+    "nameJa": "モグリュー",
+    "nameEn": "Drilbur",
+    "types": [
+      "じめん"
+    ]
+  },
+  {
+    "id": "excadrill",
+    "dexNumber": 530,
+    "nameJa": "ドリュウズ",
+    "nameEn": "Excadrill",
+    "types": [
+      "じめん",
+      "はがね"
+    ]
+  },
+  {
+    "id": "timburr",
+    "dexNumber": 532,
+    "nameJa": "ドッコラー",
+    "nameEn": "Timburr",
+    "types": [
+      "かくとう"
+    ]
+  },
+  {
+    "id": "gurdurr",
+    "dexNumber": 533,
+    "nameJa": "ドテッコツ",
+    "nameEn": "Gurdurr",
+    "types": [
+      "かくとう"
+    ]
+  },
+  {
+    "id": "conkeldurr",
+    "dexNumber": 534,
+    "nameJa": "ローブシン",
+    "nameEn": "Conkeldurr",
+    "types": [
+      "かくとう"
+    ]
+  },
+  {
+    "id": "sewaddle",
+    "dexNumber": 540,
+    "nameJa": "クルミル",
+    "nameEn": "Sewaddle",
+    "types": [
+      "むし",
+      "くさ"
+    ]
+  },
+  {
+    "id": "swadloon",
+    "dexNumber": 541,
+    "nameJa": "クルマユ",
+    "nameEn": "Swadloon",
+    "types": [
+      "むし",
+      "くさ"
+    ]
+  },
+  {
+    "id": "leavanny",
+    "dexNumber": 542,
+    "nameJa": "ハハコモリ",
+    "nameEn": "Leavanny",
+    "types": [
+      "むし",
+      "くさ"
+    ]
+  },
+  {
+    "id": "cottonee",
+    "dexNumber": 546,
+    "nameJa": "モンメン",
+    "nameEn": "Cottonee",
+    "types": [
+      "くさ",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "whimsicott",
+    "dexNumber": 547,
+    "nameJa": "エルフーン",
+    "nameEn": "Whimsicott",
+    "types": [
+      "くさ",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "petilil",
+    "dexNumber": 548,
+    "nameJa": "チュリネ",
+    "nameEn": "Petilil",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "lilligant",
+    "dexNumber": 549,
+    "nameJa": "ドレディア",
+    "nameEn": "Lilligant",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "lilligant-hisui",
+    "dexNumber": 549,
+    "nameJa": "ドレディア（ヒスイのすがた）",
+    "nameEn": "Hisuian Lilligant",
+    "types": [
+      "くさ",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "basculin-red-striped",
+    "dexNumber": 550,
+    "nameJa": "バスラオ",
+    "nameEn": "Basculin",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "basculin-blue-striped",
+    "dexNumber": 550,
+    "nameJa": "バスラオ（あおすじのすがた）",
+    "nameEn": "Blue-Striped Basculin",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "basculin-white-striped",
+    "dexNumber": 550,
+    "nameJa": "バスラオ（しろすじのすがた）",
+    "nameEn": "White-Striped Basculin",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "sandile",
+    "dexNumber": 551,
+    "nameJa": "メグロコ",
+    "nameEn": "Sandile",
+    "types": [
+      "じめん",
+      "あく"
+    ]
+  },
+  {
+    "id": "krokorok",
+    "dexNumber": 552,
+    "nameJa": "ワルビル",
+    "nameEn": "Krokorok",
+    "types": [
+      "じめん",
+      "あく"
+    ]
+  },
+  {
+    "id": "krookodile",
+    "dexNumber": 553,
+    "nameJa": "ワルビアル",
+    "nameEn": "Krookodile",
+    "types": [
+      "じめん",
+      "あく"
+    ]
+  },
+  {
+    "id": "scraggy",
+    "dexNumber": 559,
+    "nameJa": "ズルッグ",
+    "nameEn": "Scraggy",
+    "types": [
+      "あく",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "scrafty",
+    "dexNumber": 560,
+    "nameJa": "ズルズキン",
+    "nameEn": "Scrafty",
+    "types": [
+      "あく",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "zorua",
+    "dexNumber": 570,
+    "nameJa": "ゾロア",
+    "nameEn": "Zorua",
+    "types": [
+      "あく"
+    ]
+  },
+  {
+    "id": "zorua-hisui",
+    "dexNumber": 570,
+    "nameJa": "ゾロア（ヒスイのすがた）",
+    "nameEn": "Hisuian Zorua",
+    "types": [
+      "ノーマル",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "zoroark",
+    "dexNumber": 571,
+    "nameJa": "ゾロアーク",
+    "nameEn": "Zoroark",
+    "types": [
+      "あく"
+    ]
+  },
+  {
+    "id": "zoroark-hisui",
+    "dexNumber": 571,
+    "nameJa": "ゾロアーク（ヒスイのすがた）",
+    "nameEn": "Hisuian Zoroark",
+    "types": [
+      "ノーマル",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "minccino",
+    "dexNumber": 572,
+    "nameJa": "チラーミィ",
+    "nameEn": "Minccino",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "cinccino",
+    "dexNumber": 573,
+    "nameJa": "チラチーノ",
+    "nameEn": "Cinccino",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "gothita",
+    "dexNumber": 574,
+    "nameJa": "ゴチム",
+    "nameEn": "Gothita",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "gothorita",
+    "dexNumber": 575,
+    "nameJa": "ゴチミル",
+    "nameEn": "Gothorita",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "gothitelle",
+    "dexNumber": 576,
+    "nameJa": "ゴチルゼル",
+    "nameEn": "Gothitelle",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "solosis",
+    "dexNumber": 577,
+    "nameJa": "ユニラン",
+    "nameEn": "Solosis",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "duosion",
+    "dexNumber": 578,
+    "nameJa": "ダブラン",
+    "nameEn": "Duosion",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "reuniclus",
+    "dexNumber": 579,
+    "nameJa": "ランクルス",
+    "nameEn": "Reuniclus",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "ducklett",
+    "dexNumber": 580,
+    "nameJa": "コアルヒー",
+    "nameEn": "Ducklett",
+    "types": [
+      "みず",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "swanna",
+    "dexNumber": 581,
+    "nameJa": "スワンナ",
+    "nameEn": "Swanna",
+    "types": [
+      "みず",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "deerling",
+    "dexNumber": 585,
+    "nameJa": "シキジカ",
+    "nameEn": "Deerling",
+    "types": [
+      "ノーマル",
+      "くさ"
+    ]
+  },
+  {
+    "id": "sawsbuck",
+    "dexNumber": 586,
+    "nameJa": "メブキジカ",
+    "nameEn": "Sawsbuck",
+    "types": [
+      "ノーマル",
+      "くさ"
+    ]
+  },
+  {
+    "id": "foongus",
+    "dexNumber": 590,
+    "nameJa": "タマゲタケ",
+    "nameEn": "Foongus",
+    "types": [
+      "くさ",
+      "どく"
+    ]
+  },
+  {
+    "id": "amoonguss",
+    "dexNumber": 591,
+    "nameJa": "モロバレル",
+    "nameEn": "Amoonguss",
+    "types": [
+      "くさ",
+      "どく"
+    ]
+  },
+  {
+    "id": "alomomola",
+    "dexNumber": 594,
+    "nameJa": "ママンボウ",
+    "nameEn": "Alomomola",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "joltik",
+    "dexNumber": 595,
+    "nameJa": "バチュル",
+    "nameEn": "Joltik",
+    "types": [
+      "むし",
+      "でんき"
+    ]
+  },
+  {
+    "id": "galvantula",
+    "dexNumber": 596,
+    "nameJa": "デンチュラ",
+    "nameEn": "Galvantula",
+    "types": [
+      "むし",
+      "でんき"
+    ]
+  },
+  {
+    "id": "tynamo",
+    "dexNumber": 602,
+    "nameJa": "シビシラス",
+    "nameEn": "Tynamo",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "eelektrik",
+    "dexNumber": 603,
+    "nameJa": "シビビール",
+    "nameEn": "Eelektrik",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "eelektross",
+    "dexNumber": 604,
+    "nameJa": "シビルドン",
+    "nameEn": "Eelektross",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "litwick",
+    "dexNumber": 607,
+    "nameJa": "ヒトモシ",
+    "nameEn": "Litwick",
+    "types": [
+      "ゴースト",
+      "ほのお"
+    ]
+  },
+  {
+    "id": "lampent",
+    "dexNumber": 608,
+    "nameJa": "ランプラー",
+    "nameEn": "Lampent",
+    "types": [
+      "ゴースト",
+      "ほのお"
+    ]
+  },
+  {
+    "id": "chandelure",
+    "dexNumber": 609,
+    "nameJa": "シャンデラ",
+    "nameEn": "Chandelure",
+    "types": [
+      "ゴースト",
+      "ほのお"
+    ]
+  },
+  {
+    "id": "axew",
+    "dexNumber": 610,
+    "nameJa": "キバゴ",
+    "nameEn": "Axew",
+    "types": [
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "fraxure",
+    "dexNumber": 611,
+    "nameJa": "オノンド",
+    "nameEn": "Fraxure",
+    "types": [
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "haxorus",
+    "dexNumber": 612,
+    "nameJa": "オノノクス",
+    "nameEn": "Haxorus",
+    "types": [
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "cubchoo",
+    "dexNumber": 613,
+    "nameJa": "クマシュン",
+    "nameEn": "Cubchoo",
+    "types": [
+      "こおり"
+    ]
+  },
+  {
+    "id": "beartic",
+    "dexNumber": 614,
+    "nameJa": "ツンベアー",
+    "nameEn": "Beartic",
+    "types": [
+      "こおり"
+    ]
+  },
+  {
+    "id": "cryogonal",
+    "dexNumber": 615,
+    "nameJa": "フリージオ",
+    "nameEn": "Cryogonal",
+    "types": [
+      "こおり"
+    ]
+  },
+  {
+    "id": "mienfoo",
+    "dexNumber": 619,
+    "nameJa": "コジョフー",
+    "nameEn": "Mienfoo",
+    "types": [
+      "かくとう"
+    ]
+  },
+  {
+    "id": "mienshao",
+    "dexNumber": 620,
+    "nameJa": "コジョンド",
+    "nameEn": "Mienshao",
+    "types": [
+      "かくとう"
+    ]
+  },
+  {
+    "id": "golett",
+    "dexNumber": 622,
+    "nameJa": "ゴビット",
+    "nameEn": "Golett",
+    "types": [
+      "じめん",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "golurk",
+    "dexNumber": 623,
+    "nameJa": "ゴルーグ",
+    "nameEn": "Golurk",
+    "types": [
+      "じめん",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "pawniard",
+    "dexNumber": 624,
+    "nameJa": "コマタナ",
+    "nameEn": "Pawniard",
+    "types": [
+      "あく",
+      "はがね"
+    ]
+  },
+  {
+    "id": "bisharp",
+    "dexNumber": 625,
+    "nameJa": "キリキザン",
+    "nameEn": "Bisharp",
+    "types": [
+      "あく",
+      "はがね"
+    ]
+  },
+  {
+    "id": "rufflet",
+    "dexNumber": 627,
+    "nameJa": "ワシボン",
+    "nameEn": "Rufflet",
+    "types": [
+      "ノーマル",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "braviary",
+    "dexNumber": 628,
+    "nameJa": "ウォーグル",
+    "nameEn": "Braviary",
+    "types": [
+      "ノーマル",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "braviary-hisui",
+    "dexNumber": 628,
+    "nameJa": "ウォーグル（ヒスイのすがた）",
+    "nameEn": "Hisuian Braviary",
+    "types": [
+      "エスパー",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "vullaby",
+    "dexNumber": 629,
+    "nameJa": "バルチャイ",
+    "nameEn": "Vullaby",
+    "types": [
+      "あく",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "mandibuzz",
+    "dexNumber": 630,
+    "nameJa": "バルジーナ",
+    "nameEn": "Mandibuzz",
+    "types": [
+      "あく",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "deino",
+    "dexNumber": 633,
+    "nameJa": "モノズ",
+    "nameEn": "Deino",
+    "types": [
+      "あく",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "zweilous",
+    "dexNumber": 634,
+    "nameJa": "ジヘッド",
+    "nameEn": "Zweilous",
+    "types": [
+      "あく",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "hydreigon",
+    "dexNumber": 635,
+    "nameJa": "サザンドラ",
+    "nameEn": "Hydreigon",
+    "types": [
+      "あく",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "larvesta",
+    "dexNumber": 636,
+    "nameJa": "メラルバ",
+    "nameEn": "Larvesta",
+    "types": [
+      "むし",
+      "ほのお"
+    ]
+  },
+  {
+    "id": "volcarona",
+    "dexNumber": 637,
+    "nameJa": "ウルガモス",
+    "nameEn": "Volcarona",
+    "types": [
+      "むし",
+      "ほのお"
+    ]
+  },
+  {
+    "id": "cobalion",
+    "dexNumber": 638,
+    "nameJa": "コバルオン",
+    "nameEn": "Cobalion",
+    "types": [
+      "はがね",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "terrakion",
+    "dexNumber": 639,
+    "nameJa": "テラキオン",
+    "nameEn": "Terrakion",
+    "types": [
+      "いわ",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "virizion",
+    "dexNumber": 640,
+    "nameJa": "ビリジオン",
+    "nameEn": "Virizion",
+    "types": [
+      "くさ",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "tornadus-incarnate",
+    "dexNumber": 641,
+    "nameJa": "トルネロス",
+    "nameEn": "Tornadus",
+    "types": [
+      "ひこう"
+    ]
+  },
+  {
+    "id": "tornadus-therian",
+    "dexNumber": 641,
+    "nameJa": "トルネロス（れいじゅうフォルム）",
+    "nameEn": "Therian Tornadus",
+    "types": [
+      "ひこう"
+    ]
+  },
+  {
+    "id": "thundurus-incarnate",
+    "dexNumber": 642,
+    "nameJa": "ボルトロス",
+    "nameEn": "Thundurus",
+    "types": [
+      "でんき",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "thundurus-therian",
+    "dexNumber": 642,
+    "nameJa": "ボルトロス（れいじゅうフォルム）",
+    "nameEn": "Therian Thundurus",
+    "types": [
+      "でんき",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "reshiram",
+    "dexNumber": 643,
+    "nameJa": "レシラム",
+    "nameEn": "Reshiram",
+    "types": [
+      "ドラゴン",
+      "ほのお"
+    ]
+  },
+  {
+    "id": "zekrom",
+    "dexNumber": 644,
+    "nameJa": "ゼクロム",
+    "nameEn": "Zekrom",
+    "types": [
+      "ドラゴン",
+      "でんき"
+    ]
+  },
+  {
+    "id": "landorus-incarnate",
+    "dexNumber": 645,
+    "nameJa": "ランドロス",
+    "nameEn": "Landorus",
+    "types": [
+      "じめん",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "landorus-therian",
+    "dexNumber": 645,
+    "nameJa": "ランドロス（れいじゅうフォルム）",
+    "nameEn": "Therian Landorus",
+    "types": [
+      "じめん",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "kyurem",
+    "dexNumber": 646,
+    "nameJa": "キュレム",
+    "nameEn": "Kyurem",
+    "types": [
+      "ドラゴン",
+      "こおり"
+    ]
+  },
+  {
+    "id": "kyurem-black",
+    "dexNumber": 646,
+    "nameJa": "キュレム（ブラックキュレム）",
+    "nameEn": "Black Kyurem",
+    "types": [
+      "ドラゴン",
+      "こおり"
+    ]
+  },
+  {
+    "id": "kyurem-white",
+    "dexNumber": 646,
+    "nameJa": "キュレム（ホワイトキュレム）",
+    "nameEn": "White Kyurem",
+    "types": [
+      "ドラゴン",
+      "こおり"
+    ]
+  },
+  {
+    "id": "keldeo-ordinary",
+    "dexNumber": 647,
+    "nameJa": "ケルディオ",
+    "nameEn": "Keldeo",
+    "types": [
+      "みず",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "meloetta-aria",
+    "dexNumber": 648,
+    "nameJa": "メロエッタ",
+    "nameEn": "Meloetta",
+    "types": [
+      "ノーマル",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "chespin",
+    "dexNumber": 650,
+    "nameJa": "ハリマロン",
+    "nameEn": "Chespin",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "quilladin",
+    "dexNumber": 651,
+    "nameJa": "ハリボーグ",
+    "nameEn": "Quilladin",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "chesnaught",
+    "dexNumber": 652,
+    "nameJa": "ブリガロン",
+    "nameEn": "Chesnaught",
+    "types": [
+      "くさ",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "fennekin",
+    "dexNumber": 653,
+    "nameJa": "フォッコ",
+    "nameEn": "Fennekin",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "braixen",
+    "dexNumber": 654,
+    "nameJa": "テールナー",
+    "nameEn": "Braixen",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "delphox",
+    "dexNumber": 655,
+    "nameJa": "マフォクシー",
+    "nameEn": "Delphox",
+    "types": [
+      "ほのお",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "froakie",
+    "dexNumber": 656,
+    "nameJa": "ケロマツ",
+    "nameEn": "Froakie",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "frogadier",
+    "dexNumber": 657,
+    "nameJa": "ゲコガシラ",
+    "nameEn": "Frogadier",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "greninja",
+    "dexNumber": 658,
+    "nameJa": "ゲッコウガ",
+    "nameEn": "Greninja",
+    "types": [
+      "みず",
+      "あく"
+    ]
+  },
+  {
+    "id": "greninja-battle-bond",
+    "dexNumber": 658,
+    "nameJa": "ゲッコウガ（きずなへんげ）",
+    "nameEn": "Battle Bond Greninja",
+    "types": [
+      "みず",
+      "あく"
+    ]
+  },
+  {
+    "id": "fletchling",
+    "dexNumber": 661,
+    "nameJa": "ヤヤコマ",
+    "nameEn": "Fletchling",
+    "types": [
+      "ノーマル",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "fletchinder",
+    "dexNumber": 662,
+    "nameJa": "ヒノヤコマ",
+    "nameEn": "Fletchinder",
+    "types": [
+      "ほのお",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "talonflame",
+    "dexNumber": 663,
+    "nameJa": "ファイアロー",
+    "nameEn": "Talonflame",
+    "types": [
+      "ほのお",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "scatterbug",
+    "dexNumber": 664,
+    "nameJa": "コフキムシ",
+    "nameEn": "Scatterbug",
+    "types": [
+      "むし"
+    ]
+  },
+  {
+    "id": "spewpa",
+    "dexNumber": 665,
+    "nameJa": "コフーライ",
+    "nameEn": "Spewpa",
+    "types": [
+      "むし"
+    ]
+  },
+  {
+    "id": "vivillon",
+    "dexNumber": 666,
+    "nameJa": "ビビヨン",
+    "nameEn": "Vivillon",
+    "types": [
+      "むし",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "litleo",
+    "dexNumber": 667,
+    "nameJa": "シシコ",
+    "nameEn": "Litleo",
+    "types": [
+      "ほのお",
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "pyroar-male",
+    "dexNumber": 668,
+    "nameJa": "カエンジシ",
+    "nameEn": "Pyroar",
+    "types": [
+      "ほのお",
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "flabebe",
+    "dexNumber": 669,
+    "nameJa": "フラベベ",
+    "nameEn": "Flabébé",
+    "types": [
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "floette",
+    "dexNumber": 670,
+    "nameJa": "フラエッテ",
+    "nameEn": "Floette",
+    "types": [
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "florges",
+    "dexNumber": 671,
+    "nameJa": "フラージェス",
+    "nameEn": "Florges",
+    "types": [
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "skiddo",
+    "dexNumber": 672,
+    "nameJa": "メェークル",
+    "nameEn": "Skiddo",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "gogoat",
+    "dexNumber": 673,
+    "nameJa": "ゴーゴート",
+    "nameEn": "Gogoat",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "espurr",
+    "dexNumber": 677,
+    "nameJa": "ニャスパー",
+    "nameEn": "Espurr",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "meowstic-male",
+    "dexNumber": 678,
+    "nameJa": "ニャオニクス",
+    "nameEn": "Meowstic",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "meowstic-female",
+    "dexNumber": 678,
+    "nameJa": "ニャオニクス（メスのすがた）",
+    "nameEn": "Female Meowstic",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "inkay",
+    "dexNumber": 686,
+    "nameJa": "マーイーカ",
+    "nameEn": "Inkay",
+    "types": [
+      "あく",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "malamar",
+    "dexNumber": 687,
+    "nameJa": "カラマネロ",
+    "nameEn": "Malamar",
+    "types": [
+      "あく",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "skrelp",
+    "dexNumber": 690,
+    "nameJa": "クズモー",
+    "nameEn": "Skrelp",
+    "types": [
+      "どく",
+      "みず"
+    ]
+  },
+  {
+    "id": "dragalge",
+    "dexNumber": 691,
+    "nameJa": "ドラミドロ",
+    "nameEn": "Dragalge",
+    "types": [
+      "どく",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "clauncher",
+    "dexNumber": 692,
+    "nameJa": "ウデッポウ",
+    "nameEn": "Clauncher",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "clawitzer",
+    "dexNumber": 693,
+    "nameJa": "ブロスター",
+    "nameEn": "Clawitzer",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "sylveon",
+    "dexNumber": 700,
+    "nameJa": "ニンフィア",
+    "nameEn": "Sylveon",
+    "types": [
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "hawlucha",
+    "dexNumber": 701,
+    "nameJa": "ルチャブル",
+    "nameEn": "Hawlucha",
+    "types": [
+      "かくとう",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "dedenne",
+    "dexNumber": 702,
+    "nameJa": "デデンネ",
+    "nameEn": "Dedenne",
+    "types": [
+      "でんき",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "carbink",
+    "dexNumber": 703,
+    "nameJa": "メレシー",
+    "nameEn": "Carbink",
+    "types": [
+      "いわ",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "goomy",
+    "dexNumber": 704,
+    "nameJa": "ヌメラ",
+    "nameEn": "Goomy",
+    "types": [
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "sliggoo",
+    "dexNumber": 705,
+    "nameJa": "ヌメイル",
+    "nameEn": "Sliggoo",
+    "types": [
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "sliggoo-hisui",
+    "dexNumber": 705,
+    "nameJa": "ヌメイル（ヒスイのすがた）",
+    "nameEn": "Hisuian Sliggoo",
+    "types": [
+      "はがね",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "goodra",
+    "dexNumber": 706,
+    "nameJa": "ヌメルゴン",
+    "nameEn": "Goodra",
+    "types": [
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "goodra-hisui",
+    "dexNumber": 706,
+    "nameJa": "ヌメルゴン（ヒスイのすがた）",
+    "nameEn": "Hisuian Goodra",
+    "types": [
+      "はがね",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "klefki",
+    "dexNumber": 707,
+    "nameJa": "クレッフィ",
+    "nameEn": "Klefki",
+    "types": [
+      "はがね",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "phantump",
+    "dexNumber": 708,
+    "nameJa": "ボクレー",
+    "nameEn": "Phantump",
+    "types": [
+      "ゴースト",
+      "くさ"
+    ]
+  },
+  {
+    "id": "trevenant",
+    "dexNumber": 709,
+    "nameJa": "オーロット",
+    "nameEn": "Trevenant",
+    "types": [
+      "ゴースト",
+      "くさ"
+    ]
+  },
+  {
+    "id": "bergmite",
+    "dexNumber": 712,
+    "nameJa": "カチコール",
+    "nameEn": "Bergmite",
+    "types": [
+      "こおり"
+    ]
+  },
+  {
+    "id": "avalugg",
+    "dexNumber": 713,
+    "nameJa": "クレベース",
+    "nameEn": "Avalugg",
+    "types": [
+      "こおり"
+    ]
+  },
+  {
+    "id": "avalugg-hisui",
+    "dexNumber": 713,
+    "nameJa": "クレベース（ヒスイのすがた）",
+    "nameEn": "Hisuian Avalugg",
+    "types": [
+      "こおり",
+      "いわ"
+    ]
+  },
+  {
+    "id": "noibat",
+    "dexNumber": 714,
+    "nameJa": "オンバット",
+    "nameEn": "Noibat",
+    "types": [
+      "ひこう",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "noivern",
+    "dexNumber": 715,
+    "nameJa": "オンバーン",
+    "nameEn": "Noivern",
+    "types": [
+      "ひこう",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "diancie",
+    "dexNumber": 719,
+    "nameJa": "ディアンシー",
+    "nameEn": "Diancie",
+    "types": [
+      "いわ",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "hoopa",
+    "dexNumber": 720,
+    "nameJa": "フーパ",
+    "nameEn": "Hoopa",
+    "types": [
+      "エスパー",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "hoopa-unbound",
+    "dexNumber": 720,
+    "nameJa": "フーパ（ときはなたれしフーパ）",
+    "nameEn": "Hoopa Unbound",
+    "types": [
+      "エスパー",
+      "あく"
+    ]
+  },
+  {
+    "id": "volcanion",
+    "dexNumber": 721,
+    "nameJa": "ボルケニオン",
+    "nameEn": "Volcanion",
+    "types": [
+      "ほのお",
+      "みず"
+    ]
+  },
+  {
+    "id": "rowlet",
+    "dexNumber": 722,
+    "nameJa": "モクロー",
+    "nameEn": "Rowlet",
+    "types": [
+      "くさ",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "dartrix",
+    "dexNumber": 723,
+    "nameJa": "フクスロー",
+    "nameEn": "Dartrix",
+    "types": [
+      "くさ",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "decidueye",
+    "dexNumber": 724,
+    "nameJa": "ジュナイパー",
+    "nameEn": "Decidueye",
+    "types": [
+      "くさ",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "decidueye-hisui",
+    "dexNumber": 724,
+    "nameJa": "ジュナイパー（ヒスイのすがた）",
+    "nameEn": "Hisuian Decidueye",
+    "types": [
+      "くさ",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "litten",
+    "dexNumber": 725,
+    "nameJa": "ニャビー",
+    "nameEn": "Litten",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "torracat",
+    "dexNumber": 726,
+    "nameJa": "ニャヒート",
+    "nameEn": "Torracat",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "incineroar",
+    "dexNumber": 727,
+    "nameJa": "ガオガエン",
+    "nameEn": "Incineroar",
+    "types": [
+      "ほのお",
+      "あく"
+    ]
+  },
+  {
+    "id": "popplio",
+    "dexNumber": 728,
+    "nameJa": "アシマリ",
+    "nameEn": "Popplio",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "brionne",
+    "dexNumber": 729,
+    "nameJa": "オシャマリ",
+    "nameEn": "Brionne",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "primarina",
+    "dexNumber": 730,
+    "nameJa": "アシレーヌ",
+    "nameEn": "Primarina",
+    "types": [
+      "みず",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "pikipek",
+    "dexNumber": 731,
+    "nameJa": "ツツケラ",
+    "nameEn": "Pikipek",
+    "types": [
+      "ノーマル",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "trumbeak",
+    "dexNumber": 732,
+    "nameJa": "ケララッパ",
+    "nameEn": "Trumbeak",
+    "types": [
+      "ノーマル",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "toucannon",
+    "dexNumber": 733,
+    "nameJa": "ドデカバシ",
+    "nameEn": "Toucannon",
+    "types": [
+      "ノーマル",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "yungoos",
+    "dexNumber": 734,
+    "nameJa": "ヤングース",
+    "nameEn": "Yungoos",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "gumshoos",
+    "dexNumber": 735,
+    "nameJa": "デカグース",
+    "nameEn": "Gumshoos",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "grubbin",
+    "dexNumber": 736,
+    "nameJa": "アゴジムシ",
+    "nameEn": "Grubbin",
+    "types": [
+      "むし"
+    ]
+  },
+  {
+    "id": "charjabug",
+    "dexNumber": 737,
+    "nameJa": "デンヂムシ",
+    "nameEn": "Charjabug",
+    "types": [
+      "むし",
+      "でんき"
+    ]
+  },
+  {
+    "id": "vikavolt",
+    "dexNumber": 738,
+    "nameJa": "クワガノン",
+    "nameEn": "Vikavolt",
+    "types": [
+      "むし",
+      "でんき"
+    ]
+  },
+  {
+    "id": "crabrawler",
+    "dexNumber": 739,
+    "nameJa": "マケンカニ",
+    "nameEn": "Crabrawler",
+    "types": [
+      "かくとう"
+    ]
+  },
+  {
+    "id": "crabominable",
+    "dexNumber": 740,
+    "nameJa": "ケケンカニ",
+    "nameEn": "Crabominable",
+    "types": [
+      "かくとう",
+      "こおり"
+    ]
+  },
+  {
+    "id": "oricorio-baile",
+    "dexNumber": 741,
+    "nameJa": "オドリドリ",
+    "nameEn": "Oricorio",
+    "types": [
+      "ほのお",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "oricorio-pom-pom",
+    "dexNumber": 741,
+    "nameJa": "オドリドリ（ぱちぱちスタイル）",
+    "nameEn": "Pom-pom Oricorio",
+    "types": [
+      "でんき",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "oricorio-pau",
+    "dexNumber": 741,
+    "nameJa": "オドリドリ（ふらふらスタイル）",
+    "nameEn": "Pa’u Oricorio",
+    "types": [
+      "エスパー",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "oricorio-sensu",
+    "dexNumber": 741,
+    "nameJa": "オドリドリ（まいまいスタイル）",
+    "nameEn": "Sensu Oricorio",
+    "types": [
+      "ゴースト",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "cutiefly",
+    "dexNumber": 742,
+    "nameJa": "アブリー",
+    "nameEn": "Cutiefly",
+    "types": [
+      "むし",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "ribombee",
+    "dexNumber": 743,
+    "nameJa": "アブリボン",
+    "nameEn": "Ribombee",
+    "types": [
+      "むし",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "rockruff",
+    "dexNumber": 744,
+    "nameJa": "イワンコ",
+    "nameEn": "Rockruff",
+    "types": [
+      "いわ"
+    ]
+  },
+  {
+    "id": "rockruff-own-tempo",
+    "dexNumber": 744,
+    "nameJa": "イワンコ（マイペース）",
+    "nameEn": "Own Tempo Rockruff",
+    "types": [
+      "いわ"
+    ]
+  },
+  {
+    "id": "lycanroc-midday",
+    "dexNumber": 745,
+    "nameJa": "ルガルガン",
+    "nameEn": "Lycanroc",
+    "types": [
+      "いわ"
+    ]
+  },
+  {
+    "id": "lycanroc-midnight",
+    "dexNumber": 745,
+    "nameJa": "ルガルガン（まよなかのすがた）",
+    "nameEn": "Midnight Lycanroc",
+    "types": [
+      "いわ"
+    ]
+  },
+  {
+    "id": "lycanroc-dusk",
+    "dexNumber": 745,
+    "nameJa": "ルガルガン（たそがれのすがた）",
+    "nameEn": "Dusk Lycanroc",
+    "types": [
+      "いわ"
+    ]
+  },
+  {
+    "id": "mareanie",
+    "dexNumber": 747,
+    "nameJa": "ヒドイデ",
+    "nameEn": "Mareanie",
+    "types": [
+      "どく",
+      "みず"
+    ]
+  },
+  {
+    "id": "toxapex",
+    "dexNumber": 748,
+    "nameJa": "ドヒドイデ",
+    "nameEn": "Toxapex",
+    "types": [
+      "どく",
+      "みず"
+    ]
+  },
+  {
+    "id": "mudbray",
+    "dexNumber": 749,
+    "nameJa": "ドロバンコ",
+    "nameEn": "Mudbray",
+    "types": [
+      "じめん"
+    ]
+  },
+  {
+    "id": "mudsdale",
+    "dexNumber": 750,
+    "nameJa": "バンバドロ",
+    "nameEn": "Mudsdale",
+    "types": [
+      "じめん"
+    ]
+  },
+  {
+    "id": "dewpider",
+    "dexNumber": 751,
+    "nameJa": "シズクモ",
+    "nameEn": "Dewpider",
+    "types": [
+      "みず",
+      "むし"
+    ]
+  },
+  {
+    "id": "araquanid",
+    "dexNumber": 752,
+    "nameJa": "オニシズクモ",
+    "nameEn": "Araquanid",
+    "types": [
+      "みず",
+      "むし"
+    ]
+  },
+  {
+    "id": "fomantis",
+    "dexNumber": 753,
+    "nameJa": "カリキリ",
+    "nameEn": "Fomantis",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "lurantis",
+    "dexNumber": 754,
+    "nameJa": "ラランテス",
+    "nameEn": "Lurantis",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "salandit",
+    "dexNumber": 757,
+    "nameJa": "ヤトウモリ",
+    "nameEn": "Salandit",
+    "types": [
+      "どく",
+      "ほのお"
+    ]
+  },
+  {
+    "id": "salazzle",
+    "dexNumber": 758,
+    "nameJa": "エンニュート",
+    "nameEn": "Salazzle",
+    "types": [
+      "どく",
+      "ほのお"
+    ]
+  },
+  {
+    "id": "bounsweet",
+    "dexNumber": 761,
+    "nameJa": "アマカジ",
+    "nameEn": "Bounsweet",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "steenee",
+    "dexNumber": 762,
+    "nameJa": "アママイコ",
+    "nameEn": "Steenee",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "tsareena",
+    "dexNumber": 763,
+    "nameJa": "アマージョ",
+    "nameEn": "Tsareena",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "comfey",
+    "dexNumber": 764,
+    "nameJa": "キュワワー",
+    "nameEn": "Comfey",
+    "types": [
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "oranguru",
+    "dexNumber": 765,
+    "nameJa": "ヤレユータン",
+    "nameEn": "Oranguru",
+    "types": [
+      "ノーマル",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "passimian",
+    "dexNumber": 766,
+    "nameJa": "ナゲツケサル",
+    "nameEn": "Passimian",
+    "types": [
+      "かくとう"
+    ]
+  },
+  {
+    "id": "sandygast",
+    "dexNumber": 769,
+    "nameJa": "スナバァ",
+    "nameEn": "Sandygast",
+    "types": [
+      "ゴースト",
+      "じめん"
+    ]
+  },
+  {
+    "id": "palossand",
+    "dexNumber": 770,
+    "nameJa": "シロデスナ",
+    "nameEn": "Palossand",
+    "types": [
+      "ゴースト",
+      "じめん"
+    ]
+  },
+  {
+    "id": "minior-red-meteor",
+    "dexNumber": 774,
+    "nameJa": "メテノ",
+    "nameEn": "Minior",
+    "types": [
+      "いわ",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "minior-red",
+    "dexNumber": 774,
+    "nameJa": "メテノ（あかいろのコア）",
+    "nameEn": "Red Core Minior",
+    "types": [
+      "いわ",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "komala",
+    "dexNumber": 775,
+    "nameJa": "ネッコアラ",
+    "nameEn": "Komala",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "mimikyu-disguised",
+    "dexNumber": 778,
+    "nameJa": "ミミッキュ",
+    "nameEn": "Mimikyu",
+    "types": [
+      "ゴースト",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "bruxish",
+    "dexNumber": 779,
+    "nameJa": "ハギギシリ",
+    "nameEn": "Bruxish",
+    "types": [
+      "みず",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "jangmo-o",
+    "dexNumber": 782,
+    "nameJa": "ジャラコ",
+    "nameEn": "Jangmo-o",
+    "types": [
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "hakamo-o",
+    "dexNumber": 783,
+    "nameJa": "ジャランゴ",
+    "nameEn": "Hakamo-o",
+    "types": [
+      "ドラゴン",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "kommo-o",
+    "dexNumber": 784,
+    "nameJa": "ジャラランガ",
+    "nameEn": "Kommo-o",
+    "types": [
+      "ドラゴン",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "cosmog",
+    "dexNumber": 789,
+    "nameJa": "コスモッグ",
+    "nameEn": "Cosmog",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "cosmoem",
+    "dexNumber": 790,
+    "nameJa": "コスモウム",
+    "nameEn": "Cosmoem",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "solgaleo",
+    "dexNumber": 791,
+    "nameJa": "ソルガレオ",
+    "nameEn": "Solgaleo",
+    "types": [
+      "エスパー",
+      "はがね"
+    ]
+  },
+  {
+    "id": "lunala",
+    "dexNumber": 792,
+    "nameJa": "ルナアーラ",
+    "nameEn": "Lunala",
+    "types": [
+      "エスパー",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "necrozma",
+    "dexNumber": 800,
+    "nameJa": "ネクロズマ",
+    "nameEn": "Necrozma",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "necrozma-dusk",
+    "dexNumber": 800,
+    "nameJa": "ネクロズマ（たそがれのたてがみ）",
+    "nameEn": "Dusk Necrozma",
+    "types": [
+      "エスパー",
+      "はがね"
+    ]
+  },
+  {
+    "id": "necrozma-dawn",
+    "dexNumber": 800,
+    "nameJa": "ネクロズマ（あかつきのつばさ）",
+    "nameEn": "Dawn Necrozma",
+    "types": [
+      "エスパー",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "magearna",
+    "dexNumber": 801,
+    "nameJa": "マギアナ",
+    "nameEn": "Magearna",
+    "types": [
+      "はがね",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "grookey",
+    "dexNumber": 810,
+    "nameJa": "サルノリ",
+    "nameEn": "Grookey",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "thwackey",
+    "dexNumber": 811,
+    "nameJa": "バチンキー",
+    "nameEn": "Thwackey",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "rillaboom",
+    "dexNumber": 812,
+    "nameJa": "ゴリランダー",
+    "nameEn": "Rillaboom",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "scorbunny",
+    "dexNumber": 813,
+    "nameJa": "ヒバニー",
+    "nameEn": "Scorbunny",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "raboot",
+    "dexNumber": 814,
+    "nameJa": "ラビフット",
+    "nameEn": "Raboot",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "cinderace",
+    "dexNumber": 815,
+    "nameJa": "エースバーン",
+    "nameEn": "Cinderace",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "sobble",
+    "dexNumber": 816,
+    "nameJa": "メッソン",
+    "nameEn": "Sobble",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "drizzile",
+    "dexNumber": 817,
+    "nameJa": "ジメレオン",
+    "nameEn": "Drizzile",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "inteleon",
+    "dexNumber": 818,
+    "nameJa": "インテレオン",
+    "nameEn": "Inteleon",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "skwovet",
+    "dexNumber": 819,
+    "nameJa": "ホシガリス",
+    "nameEn": "Skwovet",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "greedent",
+    "dexNumber": 820,
+    "nameJa": "ヨクバリス",
+    "nameEn": "Greedent",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "rookidee",
+    "dexNumber": 821,
+    "nameJa": "ココガラ",
+    "nameEn": "Rookidee",
+    "types": [
+      "ひこう"
+    ]
+  },
+  {
+    "id": "corvisquire",
+    "dexNumber": 822,
+    "nameJa": "アオガラス",
+    "nameEn": "Corvisquire",
+    "types": [
+      "ひこう"
+    ]
+  },
+  {
+    "id": "corviknight",
+    "dexNumber": 823,
+    "nameJa": "アーマーガア",
+    "nameEn": "Corviknight",
+    "types": [
+      "ひこう",
+      "はがね"
+    ]
+  },
+  {
+    "id": "chewtle",
+    "dexNumber": 833,
+    "nameJa": "カムカメ",
+    "nameEn": "Chewtle",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "drednaw",
+    "dexNumber": 834,
+    "nameJa": "カジリガメ",
+    "nameEn": "Drednaw",
+    "types": [
+      "みず",
+      "いわ"
+    ]
+  },
+  {
+    "id": "rolycoly",
+    "dexNumber": 837,
+    "nameJa": "タンドン",
+    "nameEn": "Rolycoly",
+    "types": [
+      "いわ"
+    ]
+  },
+  {
+    "id": "carkol",
+    "dexNumber": 838,
+    "nameJa": "トロッゴン",
+    "nameEn": "Carkol",
+    "types": [
+      "いわ",
+      "ほのお"
+    ]
+  },
+  {
+    "id": "coalossal",
+    "dexNumber": 839,
+    "nameJa": "セキタンザン",
+    "nameEn": "Coalossal",
+    "types": [
+      "いわ",
+      "ほのお"
+    ]
+  },
+  {
+    "id": "applin",
+    "dexNumber": 840,
+    "nameJa": "カジッチュ",
+    "nameEn": "Applin",
+    "types": [
+      "くさ",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "flapple",
+    "dexNumber": 841,
+    "nameJa": "アップリュー",
+    "nameEn": "Flapple",
+    "types": [
+      "くさ",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "appletun",
+    "dexNumber": 842,
+    "nameJa": "タルップル",
+    "nameEn": "Appletun",
+    "types": [
+      "くさ",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "silicobra",
+    "dexNumber": 843,
+    "nameJa": "スナヘビ",
+    "nameEn": "Silicobra",
+    "types": [
+      "じめん"
+    ]
+  },
+  {
+    "id": "sandaconda",
+    "dexNumber": 844,
+    "nameJa": "サダイジャ",
+    "nameEn": "Sandaconda",
+    "types": [
+      "じめん"
+    ]
+  },
+  {
+    "id": "cramorant",
+    "dexNumber": 845,
+    "nameJa": "ウッウ",
+    "nameEn": "Cramorant",
+    "types": [
+      "ひこう",
+      "みず"
+    ]
+  },
+  {
+    "id": "arrokuda",
+    "dexNumber": 846,
+    "nameJa": "サシカマス",
+    "nameEn": "Arrokuda",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "barraskewda",
+    "dexNumber": 847,
+    "nameJa": "カマスジョー",
+    "nameEn": "Barraskewda",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "toxel",
+    "dexNumber": 848,
+    "nameJa": "エレズン",
+    "nameEn": "Toxel",
+    "types": [
+      "でんき",
+      "どく"
+    ]
+  },
+  {
+    "id": "toxtricity-amped",
+    "dexNumber": 849,
+    "nameJa": "ストリンダー",
+    "nameEn": "Toxtricity",
+    "types": [
+      "でんき",
+      "どく"
+    ]
+  },
+  {
+    "id": "toxtricity-low-key",
+    "dexNumber": 849,
+    "nameJa": "ストリンダー（ローなすがた）",
+    "nameEn": "Low Key Toxtricity",
+    "types": [
+      "でんき",
+      "どく"
+    ]
+  },
+  {
+    "id": "sinistea",
+    "dexNumber": 854,
+    "nameJa": "ヤバチャ",
+    "nameEn": "Sinistea",
+    "types": [
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "polteageist",
+    "dexNumber": 855,
+    "nameJa": "ポットデス",
+    "nameEn": "Polteageist",
+    "types": [
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "hatenna",
+    "dexNumber": 856,
+    "nameJa": "ミブリム",
+    "nameEn": "Hatenna",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "hattrem",
+    "dexNumber": 857,
+    "nameJa": "テブリム",
+    "nameEn": "Hattrem",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "hatterene",
+    "dexNumber": 858,
+    "nameJa": "ブリムオン",
+    "nameEn": "Hatterene",
+    "types": [
+      "エスパー",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "impidimp",
+    "dexNumber": 859,
+    "nameJa": "ベロバー",
+    "nameEn": "Impidimp",
+    "types": [
+      "あく",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "morgrem",
+    "dexNumber": 860,
+    "nameJa": "ギモー",
+    "nameEn": "Morgrem",
+    "types": [
+      "あく",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "grimmsnarl",
+    "dexNumber": 861,
+    "nameJa": "オーロンゲ",
+    "nameEn": "Grimmsnarl",
+    "types": [
+      "あく",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "perrserker",
+    "dexNumber": 863,
+    "nameJa": "ニャイキング",
+    "nameEn": "Perrserker",
+    "types": [
+      "はがね"
+    ]
+  },
+  {
+    "id": "milcery",
+    "dexNumber": 868,
+    "nameJa": "マホミル",
+    "nameEn": "Milcery",
+    "types": [
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "alcremie",
+    "dexNumber": 869,
+    "nameJa": "マホイップ",
+    "nameEn": "Alcremie",
+    "types": [
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "falinks",
+    "dexNumber": 870,
+    "nameJa": "タイレーツ",
+    "nameEn": "Falinks",
+    "types": [
+      "かくとう"
+    ]
+  },
+  {
+    "id": "pincurchin",
+    "dexNumber": 871,
+    "nameJa": "バチンウニ",
+    "nameEn": "Pincurchin",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "snom",
+    "dexNumber": 872,
+    "nameJa": "ユキハミ",
+    "nameEn": "Snom",
+    "types": [
+      "こおり",
+      "むし"
+    ]
+  },
+  {
+    "id": "frosmoth",
+    "dexNumber": 873,
+    "nameJa": "モスノウ",
+    "nameEn": "Frosmoth",
+    "types": [
+      "こおり",
+      "むし"
+    ]
+  },
+  {
+    "id": "stonjourner",
+    "dexNumber": 874,
+    "nameJa": "イシヘンジン",
+    "nameEn": "Stonjourner",
+    "types": [
+      "いわ"
+    ]
+  },
+  {
+    "id": "eiscue-ice",
+    "dexNumber": 875,
+    "nameJa": "コオリッポ",
+    "nameEn": "Eiscue",
+    "types": [
+      "こおり"
+    ]
+  },
+  {
+    "id": "indeedee-male",
+    "dexNumber": 876,
+    "nameJa": "イエッサン",
+    "nameEn": "Indeedee",
+    "types": [
+      "エスパー",
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "indeedee-female",
+    "dexNumber": 876,
+    "nameJa": "イエッサン（メスのすがた）",
+    "nameEn": "Female Indeedee",
+    "types": [
+      "エスパー",
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "morpeko-full-belly",
+    "dexNumber": 877,
+    "nameJa": "モルペコ",
+    "nameEn": "Morpeko",
+    "types": [
+      "でんき",
+      "あく"
+    ]
+  },
+  {
+    "id": "cufant",
+    "dexNumber": 878,
+    "nameJa": "ゾウドウ",
+    "nameEn": "Cufant",
+    "types": [
+      "はがね"
+    ]
+  },
+  {
+    "id": "copperajah",
+    "dexNumber": 879,
+    "nameJa": "ダイオウドウ",
+    "nameEn": "Copperajah",
+    "types": [
+      "はがね"
+    ]
+  },
+  {
+    "id": "duraludon",
+    "dexNumber": 884,
+    "nameJa": "ジュラルドン",
+    "nameEn": "Duraludon",
+    "types": [
+      "はがね",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "dreepy",
+    "dexNumber": 885,
+    "nameJa": "ドラメシヤ",
+    "nameEn": "Dreepy",
+    "types": [
+      "ドラゴン",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "drakloak",
+    "dexNumber": 886,
+    "nameJa": "ドロンチ",
+    "nameEn": "Drakloak",
+    "types": [
+      "ドラゴン",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "dragapult",
+    "dexNumber": 887,
+    "nameJa": "ドラパルト",
+    "nameEn": "Dragapult",
+    "types": [
+      "ドラゴン",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "zacian",
+    "dexNumber": 888,
+    "nameJa": "ザシアン",
+    "nameEn": "Zacian",
+    "types": [
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "zamazenta",
+    "dexNumber": 889,
+    "nameJa": "ザマゼンタ",
+    "nameEn": "Zamazenta",
+    "types": [
+      "かくとう"
+    ]
+  },
+  {
+    "id": "eternatus",
+    "dexNumber": 890,
+    "nameJa": "ムゲンダイナ",
+    "nameEn": "Eternatus",
+    "types": [
+      "どく",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "kubfu",
+    "dexNumber": 891,
+    "nameJa": "ダクマ",
+    "nameEn": "Kubfu",
+    "types": [
+      "かくとう"
+    ]
+  },
+  {
+    "id": "urshifu-single-strike",
+    "dexNumber": 892,
+    "nameJa": "ウーラオス",
+    "nameEn": "Urshifu",
+    "types": [
+      "かくとう",
+      "あく"
+    ]
+  },
+  {
+    "id": "urshifu-rapid-strike",
+    "dexNumber": 892,
+    "nameJa": "ウーラオス（れんげきのかた）",
+    "nameEn": "Rapid Strike Urshifu",
+    "types": [
+      "かくとう",
+      "みず"
+    ]
+  },
+  {
+    "id": "zarude",
+    "dexNumber": 893,
+    "nameJa": "ザルード",
+    "nameEn": "Zarude",
+    "types": [
+      "あく",
+      "くさ"
+    ]
+  },
+  {
+    "id": "regieleki",
+    "dexNumber": 894,
+    "nameJa": "レジエレキ",
+    "nameEn": "Regieleki",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "regidrago",
+    "dexNumber": 895,
+    "nameJa": "レジドラゴ",
+    "nameEn": "Regidrago",
+    "types": [
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "glastrier",
+    "dexNumber": 896,
+    "nameJa": "ブリザポス",
+    "nameEn": "Glastrier",
+    "types": [
+      "こおり"
+    ]
+  },
+  {
+    "id": "spectrier",
+    "dexNumber": 897,
+    "nameJa": "レイスポス",
+    "nameEn": "Spectrier",
+    "types": [
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "calyrex",
+    "dexNumber": 898,
+    "nameJa": "バドレックス",
+    "nameEn": "Calyrex",
+    "types": [
+      "エスパー",
+      "くさ"
+    ]
+  },
+  {
+    "id": "calyrex-ice",
+    "dexNumber": 898,
+    "nameJa": "バドレックス（はくばじょうのすがた）",
+    "nameEn": "Ice Calyrex",
+    "types": [
+      "エスパー",
+      "こおり"
+    ]
+  },
+  {
+    "id": "calyrex-shadow",
+    "dexNumber": 898,
+    "nameJa": "バドレックス（こくばじょうのすがた）",
+    "nameEn": "Shadow Calyrex",
+    "types": [
+      "エスパー",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "wyrdeer",
+    "dexNumber": 899,
+    "nameJa": "アヤシシ",
+    "nameEn": "Wyrdeer",
+    "types": [
+      "ノーマル",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "kleavor",
+    "dexNumber": 900,
+    "nameJa": "バサギリ",
+    "nameEn": "Kleavor",
+    "types": [
+      "むし",
+      "いわ"
+    ]
+  },
+  {
+    "id": "ursaluna",
+    "dexNumber": 901,
+    "nameJa": "ガチグマ",
+    "nameEn": "Ursaluna",
+    "types": [
+      "じめん",
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "ursaluna-bloodmoon",
+    "dexNumber": 901,
+    "nameJa": "ガチグマ（アカツキ）",
+    "nameEn": "Bloodmoon Ursaluna",
+    "types": [
+      "じめん",
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "basculegion-male",
+    "dexNumber": 902,
+    "nameJa": "イダイトウ",
+    "nameEn": "Basculegion",
+    "types": [
+      "みず",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "basculegion-female",
+    "dexNumber": 902,
+    "nameJa": "イダイトウ（メスのすがた）",
+    "nameEn": "Female Basculegion",
+    "types": [
+      "みず",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "sneasler",
+    "dexNumber": 903,
+    "nameJa": "オオニューラ",
+    "nameEn": "Sneasler",
+    "types": [
+      "かくとう",
+      "どく"
+    ]
+  },
+  {
+    "id": "overqwil",
+    "dexNumber": 904,
+    "nameJa": "ハリーマン",
+    "nameEn": "Overqwil",
+    "types": [
+      "あく",
+      "どく"
+    ]
+  },
+  {
+    "id": "enamorus-incarnate",
+    "dexNumber": 905,
+    "nameJa": "ラブトロス",
+    "nameEn": "Enamorus",
+    "types": [
+      "フェアリー",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "enamorus-therian",
+    "dexNumber": 905,
+    "nameJa": "ラブトロス（れいじゅうフォルム）",
+    "nameEn": "Therian Enamorus",
+    "types": [
+      "フェアリー",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "sprigatito",
+    "dexNumber": 906,
+    "nameJa": "ニャオハ",
+    "nameEn": "Sprigatito",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "floragato",
+    "dexNumber": 907,
+    "nameJa": "ニャローテ",
+    "nameEn": "Floragato",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "meowscarada",
+    "dexNumber": 908,
+    "nameJa": "マスカーニャ",
+    "nameEn": "Meowscarada",
+    "types": [
+      "くさ",
+      "あく"
+    ]
+  },
+  {
+    "id": "fuecoco",
+    "dexNumber": 909,
+    "nameJa": "ホゲータ",
+    "nameEn": "Fuecoco",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "crocalor",
+    "dexNumber": 910,
+    "nameJa": "アチゲータ",
+    "nameEn": "Crocalor",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "skeledirge",
+    "dexNumber": 911,
+    "nameJa": "ラウドボーン",
+    "nameEn": "Skeledirge",
+    "types": [
+      "ほのお",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "quaxly",
+    "dexNumber": 912,
+    "nameJa": "クワッス",
+    "nameEn": "Quaxly",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "quaxwell",
+    "dexNumber": 913,
+    "nameJa": "ウェルカモ",
+    "nameEn": "Quaxwell",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "quaquaval",
+    "dexNumber": 914,
+    "nameJa": "ウェーニバル",
+    "nameEn": "Quaquaval",
+    "types": [
+      "みず",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "lechonk",
+    "dexNumber": 915,
+    "nameJa": "グルトン",
+    "nameEn": "Lechonk",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "oinkologne-male",
+    "dexNumber": 916,
+    "nameJa": "パフュートン",
+    "nameEn": "Oinkologne",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "oinkologne-female",
+    "dexNumber": 916,
+    "nameJa": "パフュートン（メスのすがた）",
+    "nameEn": "Female Oinkologne",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "tarountula",
+    "dexNumber": 917,
+    "nameJa": "タマンチュラ",
+    "nameEn": "Tarountula",
+    "types": [
+      "むし"
+    ]
+  },
+  {
+    "id": "spidops",
+    "dexNumber": 918,
+    "nameJa": "ワナイダー",
+    "nameEn": "Spidops",
+    "types": [
+      "むし"
+    ]
+  },
+  {
+    "id": "nymble",
+    "dexNumber": 919,
+    "nameJa": "マメバッタ",
+    "nameEn": "Nymble",
+    "types": [
+      "むし"
+    ]
+  },
+  {
+    "id": "lokix",
+    "dexNumber": 920,
+    "nameJa": "エクスレッグ",
+    "nameEn": "Lokix",
+    "types": [
+      "むし",
+      "あく"
+    ]
+  },
+  {
+    "id": "pawmi",
+    "dexNumber": 921,
+    "nameJa": "パモ",
+    "nameEn": "Pawmi",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "pawmo",
+    "dexNumber": 922,
+    "nameJa": "パモット",
+    "nameEn": "Pawmo",
+    "types": [
+      "でんき",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "pawmot",
+    "dexNumber": 923,
+    "nameJa": "パーモット",
+    "nameEn": "Pawmot",
+    "types": [
+      "でんき",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "tandemaus",
+    "dexNumber": 924,
+    "nameJa": "ワッカネズミ",
+    "nameEn": "Tandemaus",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "maushold-family-of-four",
+    "dexNumber": 925,
+    "nameJa": "イッカネズミ",
+    "nameEn": "Maushold",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "fidough",
+    "dexNumber": 926,
+    "nameJa": "パピモッチ",
+    "nameEn": "Fidough",
+    "types": [
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "dachsbun",
+    "dexNumber": 927,
+    "nameJa": "バウッツェル",
+    "nameEn": "Dachsbun",
+    "types": [
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "smoliv",
+    "dexNumber": 928,
+    "nameJa": "ミニーブ",
+    "nameEn": "Smoliv",
+    "types": [
+      "くさ",
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "dolliv",
+    "dexNumber": 929,
+    "nameJa": "オリーニョ",
+    "nameEn": "Dolliv",
+    "types": [
+      "くさ",
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "arboliva",
+    "dexNumber": 930,
+    "nameJa": "オリーヴァ",
+    "nameEn": "Arboliva",
+    "types": [
+      "くさ",
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "squawkabilly-green-plumage",
+    "dexNumber": 931,
+    "nameJa": "イキリンコ",
+    "nameEn": "Squawkabilly",
+    "types": [
+      "ノーマル",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "squawkabilly-yellow-plumage",
+    "dexNumber": 931,
+    "nameJa": "イキリンコ（イエローフェザー）",
+    "nameEn": "Yellow Plumage Squawkabilly",
+    "types": [
+      "ノーマル",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "nacli",
+    "dexNumber": 932,
+    "nameJa": "コジオ",
+    "nameEn": "Nacli",
+    "types": [
+      "いわ"
+    ]
+  },
+  {
+    "id": "naclstack",
+    "dexNumber": 933,
+    "nameJa": "ジオヅム",
+    "nameEn": "Naclstack",
+    "types": [
+      "いわ"
+    ]
+  },
+  {
+    "id": "garganacl",
+    "dexNumber": 934,
+    "nameJa": "キョジオーン",
+    "nameEn": "Garganacl",
+    "types": [
+      "いわ"
+    ]
+  },
+  {
+    "id": "charcadet",
+    "dexNumber": 935,
+    "nameJa": "カルボウ",
+    "nameEn": "Charcadet",
+    "types": [
+      "ほのお"
+    ]
+  },
+  {
+    "id": "armarouge",
+    "dexNumber": 936,
+    "nameJa": "グレンアルマ",
+    "nameEn": "Armarouge",
+    "types": [
+      "ほのお",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "ceruledge",
+    "dexNumber": 937,
+    "nameJa": "ソウブレイズ",
+    "nameEn": "Ceruledge",
+    "types": [
+      "ほのお",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "tadbulb",
+    "dexNumber": 938,
+    "nameJa": "ズピカ",
+    "nameEn": "Tadbulb",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "bellibolt",
+    "dexNumber": 939,
+    "nameJa": "ハラバリー",
+    "nameEn": "Bellibolt",
+    "types": [
+      "でんき"
+    ]
+  },
+  {
+    "id": "wattrel",
+    "dexNumber": 940,
+    "nameJa": "カイデン",
+    "nameEn": "Wattrel",
+    "types": [
+      "でんき",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "kilowattrel",
+    "dexNumber": 941,
+    "nameJa": "タイカイデン",
+    "nameEn": "Kilowattrel",
+    "types": [
+      "でんき",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "maschiff",
+    "dexNumber": 942,
+    "nameJa": "オラチフ",
+    "nameEn": "Maschiff",
+    "types": [
+      "あく"
+    ]
+  },
+  {
+    "id": "mabosstiff",
+    "dexNumber": 943,
+    "nameJa": "マフィティフ",
+    "nameEn": "Mabosstiff",
+    "types": [
+      "あく"
+    ]
+  },
+  {
+    "id": "shroodle",
+    "dexNumber": 944,
+    "nameJa": "シルシュルー",
+    "nameEn": "Shroodle",
+    "types": [
+      "どく",
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "grafaiai",
+    "dexNumber": 945,
+    "nameJa": "タギングル",
+    "nameEn": "Grafaiai",
+    "types": [
+      "どく",
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "bramblin",
+    "dexNumber": 946,
+    "nameJa": "アノクサ",
+    "nameEn": "Bramblin",
+    "types": [
+      "くさ",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "brambleghast",
+    "dexNumber": 947,
+    "nameJa": "アノホラグサ",
+    "nameEn": "Brambleghast",
+    "types": [
+      "くさ",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "toedscool",
+    "dexNumber": 948,
+    "nameJa": "ノノクラゲ",
+    "nameEn": "Toedscool",
+    "types": [
+      "じめん",
+      "くさ"
+    ]
+  },
+  {
+    "id": "toedscruel",
+    "dexNumber": 949,
+    "nameJa": "リククラゲ",
+    "nameEn": "Toedscruel",
+    "types": [
+      "じめん",
+      "くさ"
+    ]
+  },
+  {
+    "id": "klawf",
+    "dexNumber": 950,
+    "nameJa": "ガケガニ",
+    "nameEn": "Klawf",
+    "types": [
+      "いわ"
+    ]
+  },
+  {
+    "id": "capsakid",
+    "dexNumber": 951,
+    "nameJa": "カプサイジ",
+    "nameEn": "Capsakid",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "scovillain",
+    "dexNumber": 952,
+    "nameJa": "スコヴィラン",
+    "nameEn": "Scovillain",
+    "types": [
+      "くさ",
+      "ほのお"
+    ]
+  },
+  {
+    "id": "rellor",
+    "dexNumber": 953,
+    "nameJa": "シガロコ",
+    "nameEn": "Rellor",
+    "types": [
+      "むし"
+    ]
+  },
+  {
+    "id": "rabsca",
+    "dexNumber": 954,
+    "nameJa": "ベラカス",
+    "nameEn": "Rabsca",
+    "types": [
+      "むし",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "flittle",
+    "dexNumber": 955,
+    "nameJa": "ヒラヒナ",
+    "nameEn": "Flittle",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "espathra",
+    "dexNumber": 956,
+    "nameJa": "クエスパトラ",
+    "nameEn": "Espathra",
+    "types": [
+      "エスパー"
+    ]
+  },
+  {
+    "id": "tinkatink",
+    "dexNumber": 957,
+    "nameJa": "カヌチャン",
+    "nameEn": "Tinkatink",
+    "types": [
+      "フェアリー",
+      "はがね"
+    ]
+  },
+  {
+    "id": "tinkatuff",
+    "dexNumber": 958,
+    "nameJa": "ナカヌチャン",
+    "nameEn": "Tinkatuff",
+    "types": [
+      "フェアリー",
+      "はがね"
+    ]
+  },
+  {
+    "id": "tinkaton",
+    "dexNumber": 959,
+    "nameJa": "デカヌチャン",
+    "nameEn": "Tinkaton",
+    "types": [
+      "フェアリー",
+      "はがね"
+    ]
+  },
+  {
+    "id": "wiglett",
+    "dexNumber": 960,
+    "nameJa": "ウミディグダ",
+    "nameEn": "Wiglett",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "wugtrio",
+    "dexNumber": 961,
+    "nameJa": "ウミトリオ",
+    "nameEn": "Wugtrio",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "bombirdier",
+    "dexNumber": 962,
+    "nameJa": "オトシドリ",
+    "nameEn": "Bombirdier",
+    "types": [
+      "ひこう",
+      "あく"
+    ]
+  },
+  {
+    "id": "finizen",
+    "dexNumber": 963,
+    "nameJa": "ナミイルカ",
+    "nameEn": "Finizen",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "palafin-zero",
+    "dexNumber": 964,
+    "nameJa": "イルカマン",
+    "nameEn": "Palafin",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "varoom",
+    "dexNumber": 965,
+    "nameJa": "ブロロン",
+    "nameEn": "Varoom",
+    "types": [
+      "はがね",
+      "どく"
+    ]
+  },
+  {
+    "id": "revavroom",
+    "dexNumber": 966,
+    "nameJa": "ブロロローム",
+    "nameEn": "Revavroom",
+    "types": [
+      "はがね",
+      "どく"
+    ]
+  },
+  {
+    "id": "cyclizar",
+    "dexNumber": 967,
+    "nameJa": "モトトカゲ",
+    "nameEn": "Cyclizar",
+    "types": [
+      "ドラゴン",
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "orthworm",
+    "dexNumber": 968,
+    "nameJa": "ミミズズ",
+    "nameEn": "Orthworm",
+    "types": [
+      "はがね"
+    ]
+  },
+  {
+    "id": "glimmet",
+    "dexNumber": 969,
+    "nameJa": "キラーメ",
+    "nameEn": "Glimmet",
+    "types": [
+      "いわ",
+      "どく"
+    ]
+  },
+  {
+    "id": "glimmora",
+    "dexNumber": 970,
+    "nameJa": "キラフロル",
+    "nameEn": "Glimmora",
+    "types": [
+      "いわ",
+      "どく"
+    ]
+  },
+  {
+    "id": "greavard",
+    "dexNumber": 971,
+    "nameJa": "ボチ",
+    "nameEn": "Greavard",
+    "types": [
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "houndstone",
+    "dexNumber": 972,
+    "nameJa": "ハカドッグ",
+    "nameEn": "Houndstone",
+    "types": [
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "flamigo",
+    "dexNumber": 973,
+    "nameJa": "カラミンゴ",
+    "nameEn": "Flamigo",
+    "types": [
+      "ひこう",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "cetoddle",
+    "dexNumber": 974,
+    "nameJa": "アルクジラ",
+    "nameEn": "Cetoddle",
+    "types": [
+      "こおり"
+    ]
+  },
+  {
+    "id": "cetitan",
+    "dexNumber": 975,
+    "nameJa": "ハルクジラ",
+    "nameEn": "Cetitan",
+    "types": [
+      "こおり"
+    ]
+  },
+  {
+    "id": "veluza",
+    "dexNumber": 976,
+    "nameJa": "ミガルーサ",
+    "nameEn": "Veluza",
+    "types": [
+      "みず",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "dondozo",
+    "dexNumber": 977,
+    "nameJa": "ヘイラッシャ",
+    "nameEn": "Dondozo",
+    "types": [
+      "みず"
+    ]
+  },
+  {
+    "id": "tatsugiri-curly",
+    "dexNumber": 978,
+    "nameJa": "シャリタツ",
+    "nameEn": "Tatsugiri",
+    "types": [
+      "ドラゴン",
+      "みず"
+    ]
+  },
+  {
+    "id": "annihilape",
+    "dexNumber": 979,
+    "nameJa": "コノヨザル",
+    "nameEn": "Annihilape",
+    "types": [
+      "かくとう",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "clodsire",
+    "dexNumber": 980,
+    "nameJa": "ドオー",
+    "nameEn": "Clodsire",
+    "types": [
+      "どく",
+      "じめん"
+    ]
+  },
+  {
+    "id": "farigiraf",
+    "dexNumber": 981,
+    "nameJa": "リキキリン",
+    "nameEn": "Farigiraf",
+    "types": [
+      "ノーマル",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "dudunsparce-two-segment",
+    "dexNumber": 982,
+    "nameJa": "ノココッチ",
+    "nameEn": "Dudunsparce",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "kingambit",
+    "dexNumber": 983,
+    "nameJa": "ドドゲザン",
+    "nameEn": "Kingambit",
+    "types": [
+      "あく",
+      "はがね"
+    ]
+  },
+  {
+    "id": "great-tusk",
+    "dexNumber": 984,
+    "nameJa": "イダイナキバ",
+    "nameEn": "Great Tusk",
+    "types": [
+      "じめん",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "scream-tail",
+    "dexNumber": 985,
+    "nameJa": "サケブシッポ",
+    "nameEn": "Scream Tail",
+    "types": [
+      "フェアリー",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "brute-bonnet",
+    "dexNumber": 986,
+    "nameJa": "アラブルタケ",
+    "nameEn": "Brute Bonnet",
+    "types": [
+      "くさ",
+      "あく"
+    ]
+  },
+  {
+    "id": "flutter-mane",
+    "dexNumber": 987,
+    "nameJa": "ハバタクカミ",
+    "nameEn": "Flutter Mane",
+    "types": [
+      "ゴースト",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "slither-wing",
+    "dexNumber": 988,
+    "nameJa": "チヲハウハネ",
+    "nameEn": "Slither Wing",
+    "types": [
+      "むし",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "sandy-shocks",
+    "dexNumber": 989,
+    "nameJa": "スナノケガワ",
+    "nameEn": "Sandy Shocks",
+    "types": [
+      "でんき",
+      "じめん"
+    ]
+  },
+  {
+    "id": "iron-treads",
+    "dexNumber": 990,
+    "nameJa": "テツノワダチ",
+    "nameEn": "Iron Treads",
+    "types": [
+      "じめん",
+      "はがね"
+    ]
+  },
+  {
+    "id": "iron-bundle",
+    "dexNumber": 991,
+    "nameJa": "テツノツツミ",
+    "nameEn": "Iron Bundle",
+    "types": [
+      "こおり",
+      "みず"
+    ]
+  },
+  {
+    "id": "iron-hands",
+    "dexNumber": 992,
+    "nameJa": "テツノカイナ",
+    "nameEn": "Iron Hands",
+    "types": [
+      "かくとう",
+      "でんき"
+    ]
+  },
+  {
+    "id": "iron-jugulis",
+    "dexNumber": 993,
+    "nameJa": "テツノコウベ",
+    "nameEn": "Iron Jugulis",
+    "types": [
+      "あく",
+      "ひこう"
+    ]
+  },
+  {
+    "id": "iron-moth",
+    "dexNumber": 994,
+    "nameJa": "テツノドクガ",
+    "nameEn": "Iron Moth",
+    "types": [
+      "ほのお",
+      "どく"
+    ]
+  },
+  {
+    "id": "iron-thorns",
+    "dexNumber": 995,
+    "nameJa": "テツノイバラ",
+    "nameEn": "Iron Thorns",
+    "types": [
+      "いわ",
+      "でんき"
+    ]
+  },
+  {
+    "id": "frigibax",
+    "dexNumber": 996,
+    "nameJa": "セビエ",
+    "nameEn": "Frigibax",
+    "types": [
+      "ドラゴン",
+      "こおり"
+    ]
+  },
+  {
+    "id": "arctibax",
+    "dexNumber": 997,
+    "nameJa": "セゴール",
+    "nameEn": "Arctibax",
+    "types": [
+      "ドラゴン",
+      "こおり"
+    ]
+  },
+  {
+    "id": "baxcalibur",
+    "dexNumber": 998,
+    "nameJa": "セグレイブ",
+    "nameEn": "Baxcalibur",
+    "types": [
+      "ドラゴン",
+      "こおり"
+    ]
+  },
+  {
+    "id": "gimmighoul",
+    "dexNumber": 999,
+    "nameJa": "コレクレー",
+    "nameEn": "Gimmighoul",
+    "types": [
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "gimmighoul-roaming",
+    "dexNumber": 999,
+    "nameJa": "コレクレー（とほフォルム）",
+    "nameEn": "Roaming Form Gimmighoul",
+    "types": [
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "gholdengo",
+    "dexNumber": 1000,
+    "nameJa": "サーフゴー",
+    "nameEn": "Gholdengo",
+    "types": [
+      "はがね",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "wo-chien",
+    "dexNumber": 1001,
+    "nameJa": "チオンジェン",
+    "nameEn": "Wo-Chien",
+    "types": [
+      "あく",
+      "くさ"
+    ]
+  },
+  {
+    "id": "chien-pao",
+    "dexNumber": 1002,
+    "nameJa": "パオジアン",
+    "nameEn": "Chien-Pao",
+    "types": [
+      "あく",
+      "こおり"
+    ]
+  },
+  {
+    "id": "ting-lu",
+    "dexNumber": 1003,
+    "nameJa": "ディンルー",
+    "nameEn": "Ting-Lu",
+    "types": [
+      "あく",
+      "じめん"
+    ]
+  },
+  {
+    "id": "chi-yu",
+    "dexNumber": 1004,
+    "nameJa": "イーユイ",
+    "nameEn": "Chi-Yu",
+    "types": [
+      "あく",
+      "ほのお"
+    ]
+  },
+  {
+    "id": "roaring-moon",
+    "dexNumber": 1005,
+    "nameJa": "トドロクツキ",
+    "nameEn": "Roaring Moon",
+    "types": [
+      "ドラゴン",
+      "あく"
+    ]
+  },
+  {
+    "id": "iron-valiant",
+    "dexNumber": 1006,
+    "nameJa": "テツノブジン",
+    "nameEn": "Iron Valiant",
+    "types": [
+      "フェアリー",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "koraidon",
+    "dexNumber": 1007,
+    "nameJa": "コライドン",
+    "nameEn": "Koraidon",
+    "types": [
+      "かくとう",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "miraidon",
+    "dexNumber": 1008,
+    "nameJa": "ミライドン",
+    "nameEn": "Miraidon",
+    "types": [
+      "でんき",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "walking-wake",
+    "dexNumber": 1009,
+    "nameJa": "ウネルミナモ",
+    "nameEn": "Walking Wake",
+    "types": [
+      "みず",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "iron-leaves",
+    "dexNumber": 1010,
+    "nameJa": "テツノイサハ",
+    "nameEn": "Iron Leaves",
+    "types": [
+      "くさ",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "dipplin",
+    "dexNumber": 1011,
+    "nameJa": "カミッチュ",
+    "nameEn": "Dipplin",
+    "types": [
+      "くさ",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "poltchageist",
+    "dexNumber": 1012,
+    "nameJa": "チャデス",
+    "nameEn": "Poltchageist",
+    "types": [
+      "くさ",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "sinistcha",
+    "dexNumber": 1013,
+    "nameJa": "ヤバソチャ",
+    "nameEn": "Sinistcha",
+    "types": [
+      "くさ",
+      "ゴースト"
+    ]
+  },
+  {
+    "id": "okidogi",
+    "dexNumber": 1014,
+    "nameJa": "イイネイヌ",
+    "nameEn": "Okidogi",
+    "types": [
+      "どく",
+      "かくとう"
+    ]
+  },
+  {
+    "id": "munkidori",
+    "dexNumber": 1015,
+    "nameJa": "マシマシラ",
+    "nameEn": "Munkidori",
+    "types": [
+      "どく",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "fezandipiti",
+    "dexNumber": 1016,
+    "nameJa": "キチキギス",
+    "nameEn": "Fezandipiti",
+    "types": [
+      "どく",
+      "フェアリー"
+    ]
+  },
+  {
+    "id": "ogerpon",
+    "dexNumber": 1017,
+    "nameJa": "オーガポン",
+    "nameEn": "Ogerpon",
+    "types": [
+      "くさ"
+    ]
+  },
+  {
+    "id": "ogerpon-wellspring-mask",
+    "dexNumber": 1017,
+    "nameJa": "オーガポン（いどのめん）",
+    "nameEn": "Wellspring Mask Ogerpon",
+    "types": [
+      "くさ",
+      "みず"
+    ]
+  },
+  {
+    "id": "ogerpon-hearthflame-mask",
+    "dexNumber": 1017,
+    "nameJa": "オーガポン（かまどのめん）",
+    "nameEn": "Hearthflame Mask Ogerpon",
+    "types": [
+      "くさ",
+      "ほのお"
+    ]
+  },
+  {
+    "id": "ogerpon-cornerstone-mask",
+    "dexNumber": 1017,
+    "nameJa": "オーガポン（いしずえのめん）",
+    "nameEn": "Cornerstone Mask Ogerpon",
+    "types": [
+      "くさ",
+      "いわ"
+    ]
+  },
+  {
+    "id": "archaludon",
+    "dexNumber": 1018,
+    "nameJa": "ブリジュラス",
+    "nameEn": "Archaludon",
+    "types": [
+      "はがね",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "hydrapple",
+    "dexNumber": 1019,
+    "nameJa": "カミツオロチ",
+    "nameEn": "Hydrapple",
+    "types": [
+      "くさ",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "gouging-fire",
+    "dexNumber": 1020,
+    "nameJa": "ウガツホムラ",
+    "nameEn": "Gouging Fire",
+    "types": [
+      "ほのお",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "raging-bolt",
+    "dexNumber": 1021,
+    "nameJa": "タケルライコ",
+    "nameEn": "Raging Bolt",
+    "types": [
+      "でんき",
+      "ドラゴン"
+    ]
+  },
+  {
+    "id": "iron-boulder",
+    "dexNumber": 1022,
+    "nameJa": "テツノイワオ",
+    "nameEn": "Iron Boulder",
+    "types": [
+      "いわ",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "iron-crown",
+    "dexNumber": 1023,
+    "nameJa": "テツノカシラ",
+    "nameEn": "Iron Crown",
+    "types": [
+      "はがね",
+      "エスパー"
+    ]
+  },
+  {
+    "id": "terapagos",
+    "dexNumber": 1024,
+    "nameJa": "テラパゴス",
+    "nameEn": "Terapagos",
+    "types": [
+      "ノーマル"
+    ]
+  },
+  {
+    "id": "pecharunt",
+    "dexNumber": 1025,
+    "nameJa": "モモワロウ",
+    "nameEn": "Pecharunt",
+    "types": [
+      "どく",
+      "ゴースト"
+    ]
+  }
+]
