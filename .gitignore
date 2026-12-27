@@ -20,3 +20,6 @@ Thumbs.db
 # テスト・npmの記録
 coverage/
 npm-debug.log*
+
+# ポケモンのデータを作るスクリプトが、PokéAPIから取った物を保存する場所
+scripts/.cache/

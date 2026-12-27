@@ -5,6 +5,7 @@
 好きなポケモンを1匹選ぶと、AIがそのポケモンを主役にしたパーティーと戦い方の解説を提案するWebツール。個人の練習用（AIが書いたコードを、PRごとにレビューする練習）。
 
 - 企画の背景・設計：[docs/design-spec.md](docs/design-spec.md)
+- 実装のハマりどころ：[docs/gotchas.md](docs/gotchas.md)
 
 ## 特徴
 
