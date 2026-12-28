@@ -24,6 +24,7 @@ type Named = { name: string; url: string };
 type LangName = { name: string; language: Named };
 type Species = {
   id: number;
+  name: string;
   names: LangName[];
   is_legendary: boolean;
   is_mythical: boolean;
@@ -135,7 +136,10 @@ async function main() {
     if (v.pokemon.forms.length > 1 && !form.is_default) throw new Error(`姿の最初の形が、その姿の基本の形ではありません：${v.pokemon.name}`);
     return { ...v, form };
   });
-  const usable = withForm.filter((v) => !v.form.is_battle_only);
+  // PokéAPIに「戦闘中だけ」の印が無いが、実際は戦闘中だけの姿も外す。
+  // メテノのコアの姿（minior-redなど）は、戦闘中にHPが半分以下になった時だけの姿で、チームには流星の姿（minior-*-meteor）しか入れられない
+  const unmarkedBattleOnly = (v: (typeof withForm)[number]) => v.species.name === "minior" && !v.pokemon.name.endsWith("-meteor");
+  const usable = withForm.filter((v) => !v.form.is_battle_only && !unmarkedBattleOnly(v));
 
   // 3. 同じ種類の中で、タイプ・特性・種族値がすべて同じ姿は1つにまとめる（基本の姿か、番号の小さい方を残す）
   const sameKey = (p: Pokemon) =>

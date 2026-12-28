@@ -83,6 +83,10 @@ describe("対象外のポケモンが入っていない", () => {
     expect(listIds()).not.toContain("palafin-hero");
   });
 
+  test("PokéAPIに印が無い戦闘中だけの姿（メテノのコアの姿）は入らず、流星の姿だけが入っている", () => {
+    expect(getPokemonList().filter((p) => p.dexNumber === 774).map((p) => p.id)).toEqual(["minior-red-meteor"]);
+  });
+
   test("タイプ・特性・種族値がすべて同じ姿（コライドンの乗り物の形）は、1つにまとまっている", () => {
     expect(getPokemonList().filter((p) => p.dexNumber === 1007).map((p) => p.id)).toEqual(["koraidon"]);
   });
