@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "test": "vitest run",
-    "typecheck": "next typegen && tsc --noEmit"
+    "typecheck": "next typegen && tsc --noEmit",
+    "data:pokemon": "node scripts/build-pokemon-data.mts"
   },
   "dependencies": {
     "@base-ui/react": "^1.10.0",
