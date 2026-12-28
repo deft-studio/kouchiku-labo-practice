@@ -38,7 +38,7 @@ jobs:
       PR_NUMBER: ${{ github.event.pull_request.number || github.event.issue.number }}
     steps:
       # コメントで動いた時も、PRの中身（mainではなく）を読むため、PRの最新を取り出す
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: refs/pull/${{ env.PR_NUMBER }}/head
           fetch-depth: 1
