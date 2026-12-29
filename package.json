@@ -9,7 +9,8 @@
     "lint": "eslint",
     "test": "vitest run",
     "typecheck": "next typegen && tsc --noEmit",
-    "data:pokemon": "node scripts/build-pokemon-data.mts"
+    "data:pokemon": "node scripts/build-pokemon-data.mts",
+    "data:smogon": "node scripts/build-smogon-sets.mts"
   },
   "dependencies": {
     "@base-ui/react": "^1.10.0",
