@@ -21,3 +21,11 @@
 ## PokéAPIの「戦闘中だけ」の印が付いていない、戦闘中だけの姿がある
 
 メテノのコアの姿（`minior-red`など7色）は、戦闘中にHPが半分以下になった時だけの姿だが、`is_battle_only`が付いていない。SVで覚える技の記録もあるので、印だけで見分けると一覧に入ってしまう。`scripts/build-pokemon-data.mts`の手順2で、名前を指定して外している。
+
+## Smogonの統計の名前・中身は、PokéAPIとそろっていない
+
+- ポケモンの名前：メスの姿は`Indeedee-F`（PokéAPIは`indeedee-female`）、ネクロズマは`Necrozma-Dusk-Mane`（`necrozma-dusk`）のように、印の付け方が違う。くちたけんを持つザシアン（`Zacian-Crowned`）は、持たないザシアン（`Zacian`）と別の名前で数えられている。PokéAPIでは戦闘中だけの姿なので、タスク4の一覧には無い
+- 技・持ち物・特性：空白も記号も無い英語の印（`bodypress`・`heavydutyboots`）で、PokéAPIの名前（`body-press`）と形が違う
+- 技の空き（`""`）と持ち物なし（`nothing`）が、技・持ち物と同じ並びに入っている
+
+合わせ方は、`scripts/build-smogon-sets.mts`の`toListId`と`MANUAL_IDS`を見る。
