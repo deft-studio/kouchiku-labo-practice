@@ -8,11 +8,14 @@
 // - すべての強さの試合を使う（末尾が -0 のファイル）。強い試合だけに絞ると、シングルで型のあるポケモンが半分ほどに減るため
 // - 項目ごとに、そのポケモンを使った数のうち5%以上で使われていた物を、割合つきで全部残す（技は4つ覚えるので、合計が100%を超える）
 // - 技の空き（""）と持ち物なし（"nothing"）は、技・持ち物ではないので入れない
+// - 技・持ち物・特性・性格の名前は、PokéAPIの日本語の名前に置き換えてから書き出す。合わせられない名前があれば止める（英語のまま残さない）。
+//   PokéAPIから取ったデータは、手元に保存する（scripts/pokeapi.mts）
 
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import type { PokemonListItem } from "../lib/pokemon-data";
 import type { BattleFormat, SmogonSets, SpreadEntry, UsageEntry } from "../lib/smogon-sets";
+import { API, getJson, jaName, mapLimit, type LangName, type Named } from "./pokeapi.mts";
 
 const MONTH = "2026-03";
 const SOURCES: Record<BattleFormat, string> = {
@@ -65,7 +68,7 @@ function toListId(smogonName: string, list: PokemonListItem[]): string | undefin
 
 const percent = (count: number, total: number) => Math.round((count / total) * 1000) / 10;
 
-// 5%以上の物を、割合の大きい順（同じ割合なら名前の順）に並べる
+// 5%以上の物を、割合の大きい順（同じ割合ならSmogonの英語の印の順）に並べる
 function usage(counts: Counts, total: number, skip: string[] = []): UsageEntry[] {
   return Object.entries(counts)
     .filter(([name, count]) => !skip.includes(name) && count / total >= MIN_RATIO)
@@ -126,13 +129,69 @@ async function buildFormat(url: string, list: PokemonListItem[]): Promise<Record
   return result;
 }
 
+// 名前を置き換える物の種類（PokéAPIの窓口の名前）
+type Kind = "move" | "item" | "ability" | "nature";
+type JaNames = Record<Kind, Map<string, string>>;
+
+// Smogonの印とPokéAPIの名前を、比べやすい形にする（例：「bodypress」「body-press」→「bodypress」、性格の「Relaxed」→「relaxed」）
+const toKey = (name: string) => name.toLowerCase().replace(/[^a-z0-9]/g, "");
+
+// Smogonの英語の印 → PokéAPIの日本語の名前、の表を作る。PokéAPIの名前に1つに合わせられない印があれば、まとめて止める
+async function buildJaNames(kind: Kind, smogonNames: Set<string>): Promise<Map<string, string>> {
+  const all = await getJson<{ results: Named[] }>(`${API}${kind}?limit=100000`);
+  const urlsByKey = new Map<string, string[]>();
+  for (const { name, url } of all.results) urlsByKey.set(toKey(name), [...(urlsByKey.get(toKey(name)) ?? []), url]);
+
+  const unmatched = [...smogonNames].filter((name) => urlsByKey.get(toKey(name))?.length !== 1);
+  if (unmatched.length > 0) throw new Error(`PokéAPIの${kind}の名前に合わせられない印があります：${unmatched.join(", ")}`);
+
+  const result = new Map<string, string>();
+  await mapLimit([...smogonNames], async (name) => {
+    const url = urlsByKey.get(toKey(name))![0];
+    result.set(name, jaName((await getJson<{ names: LangName[] }>(url)).names, `${kind} ${name}`));
+  });
+  return result;
+}
+
+// 1匹分の型の名前を、日本語の名前に置き換える（表は、使われている名前を全部集めて作るので、表に無い名前は来ない）
+function toJa(sets: SmogonSets, ja: JaNames): SmogonSets {
+  const rename = (entries: UsageEntry[], kind: Kind) => entries.map((e) => ({ ...e, name: ja[kind].get(e.name)! }));
+  return {
+    moves: rename(sets.moves, "move"),
+    items: rename(sets.items, "item"),
+    abilities: rename(sets.abilities, "ability"),
+    spreads: sets.spreads.map((s) => ({ ...s, nature: ja.nature.get(s.nature)! })),
+  };
+}
+
+async function translateAll(formats: Record<BattleFormat, Record<string, SmogonSets>>): Promise<Record<BattleFormat, Record<string, SmogonSets>>> {
+  // 両方の形式で使われている名前を、種類ごとに集めてから、PokéAPIで日本語の名前を引く
+  const used: Record<Kind, Set<string>> = { move: new Set(), item: new Set(), ability: new Set(), nature: new Set() };
+  for (const sets of Object.values(formats).flatMap((byId) => Object.values(byId))) {
+    for (const e of sets.moves) used.move.add(e.name);
+    for (const e of sets.items) used.item.add(e.name);
+    for (const e of sets.abilities) used.ability.add(e.name);
+    for (const s of sets.spreads) used.nature.add(s.nature);
+  }
+  const ja: JaNames = {
+    move: await buildJaNames("move", used.move),
+    item: await buildJaNames("item", used.item),
+    ability: await buildJaNames("ability", used.ability),
+    nature: await buildJaNames("nature", used.nature),
+  };
+  const translate = (byId: Record<string, SmogonSets>) => Object.fromEntries(Object.entries(byId).map(([id, sets]) => [id, toJa(sets, ja)]));
+  return { singles: translate(formats.singles), doubles: translate(formats.doubles) };
+}
+
 async function main() {
   const list = JSON.parse(await readFile(path.join(DATA_DIR, "pokemon-list.json"), "utf8")) as PokemonListItem[];
   for (const [name, id] of Object.entries(MANUAL_IDS)) {
     if (!list.some((p) => p.id === id)) throw new Error(`手で書いた印が、タスク4の一覧にありません：${name} → ${id}`);
   }
-  const singles = await buildFormat(SOURCES.singles, list);
-  const doubles = await buildFormat(SOURCES.doubles, list);
+  const { singles, doubles } = await translateAll({
+    singles: await buildFormat(SOURCES.singles, list),
+    doubles: await buildFormat(SOURCES.doubles, list),
+  });
   await writeFile(path.join(DATA_DIR, "smogon-sets.json"), JSON.stringify({ singles, doubles }, null, 2) + "\n");
   console.log(`${MONTH}の統計から、シングル ${Object.keys(singles).length}匹・ダブル ${Object.keys(doubles).length}匹の型を書き出しました`);
 }
