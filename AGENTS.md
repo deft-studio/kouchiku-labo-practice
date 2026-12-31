@@ -53,7 +53,7 @@
 - 起動：`npm run dev`
 - 確かめる：`npm test`・`npm run lint`・`npm run typecheck`・`npm run build`
 - ポケモンのデータを作り直す：`npm run data:pokemon`（PokéAPIから取って`data/`に書き出す。取った物は`scripts/.cache/`に保存され、2回目からはPokéAPIを呼ばない。PokéAPIの新しいデータで作り直す時は、`scripts/.cache/`を消してから流す）
-- 対戦でよく使われる型を作り直す：`npm run data:smogon`（Smogonの使用率の統計を取って`data/smogon-sets.json`に書き出す。`data/pokemon-list.json`の姿ごとの印に合わせるので、ポケモンのデータを作り直した後に流す。合わせられない名前があると止まるので、`scripts/build-smogon-sets.mts`の手で書く一覧に足すかを決める）
+- 対戦でよく使われる型を作り直す：`npm run data:smogon`（Smogonの使用率の統計を取って`data/smogon-sets.json`に書き出す。`data/pokemon-list.json`の姿ごとの印に合わせるので、ポケモンのデータを作り直した後に流す。ポケモンの名前を合わせられないと止まるので、`scripts/build-smogon-sets.mts`の手で書く一覧に足すかを決める。技・持ち物・特性・性格の日本語の名前はPokéAPIから取り〈保存は`scripts/.cache/`〉、PokéAPIの名前に合わせられない物があっても止まる）
 - 公開：PRごとにVercelがプレビューを作り、mainへのマージで本番に公開する（手で公開しない）
 
 <!-- BEGIN:nextjs-agent-rules -->

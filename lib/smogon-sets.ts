@@ -25,7 +25,7 @@ export type SpreadEntry = {
 
 /**
  * 1匹分の型。どの項目も、5%以上使われていた物を割合の大きい順に全部並べた候補の一覧。
- * 名前はSmogonの英語の印のまま（例：bodypress）。技は4つ覚えるので、割合の合計は100%を超える
+ * 技・持ち物・特性・性格の名前は、PokéAPIの日本語の名前（例：ボディプレス）。技は4つ覚えるので、割合の合計は100%を超える
  */
 export type SmogonSets = {
   moves: UsageEntry[];

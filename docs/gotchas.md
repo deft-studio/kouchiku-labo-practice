@@ -28,4 +28,4 @@
 - 技・持ち物・特性：空白も記号も無い英語の印（`bodypress`・`heavydutyboots`）で、PokéAPIの名前（`body-press`）と形が違う
 - 技の空き（`""`）と持ち物なし（`nothing`）が、技・持ち物と同じ並びに入っている
 
-合わせ方は、`scripts/build-smogon-sets.mts`の`toListId`と`MANUAL_IDS`を見る。
+合わせ方は、`scripts/build-smogon-sets.mts`の、ポケモンの名前は`toListId`と`MANUAL_IDS`、技・持ち物・特性・性格の名前は`toKey`を見る。

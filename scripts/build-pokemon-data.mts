@@ -5,23 +5,17 @@
 //   HOMEから移せばSVで使えるポケモンにも、この記録がある（SVに移せないトゲピーや、メガシンカの姿には無い）
 // - 戦闘中だけの姿（マイティフォルムなど）は、PokéAPIの「戦闘中だけ」の印で外す。印が無いメテノのコアの姿だけは、名前を指定して外す
 // - 同じ図鑑の番号の姿は、タイプ・特性・種族値のどれかが違う時だけ、別々のポケモンとして並べる
-// - 取ったデータは scripts/.cache/pokeapi/ に保存し、2回目からはPokéAPIを呼ばない
-//   （PokéAPIの利用の決まりで、手元に保存するよう頼まれているため）。新しいデータで作り直す時は、scripts/.cache/ を消してから流す
+// - PokéAPIから取ったデータは、手元に保存する（scripts/pokeapi.mts）
 
-import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
+import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import type { PokemonDetail, PokemonListItem } from "../lib/pokemon-data";
+import { API, findName, getJson, jaName, mapLimit, type LangName, type Named } from "./pokeapi.mts";
 
-const API = "https://pokeapi.co/api/v2/";
-const CACHE_DIR = path.join(import.meta.dirname, ".cache", "pokeapi");
 const OUT_DIR = path.join(import.meta.dirname, "..", "data");
 // SVの本編と、追加コンテンツ（碧の仮面・藍の円盤）
 const SV_VERSION_GROUPS = new Set(["scarlet-violet", "the-teal-mask", "the-indigo-disk"]);
-// PokéAPIへ同時に送る数。相手の負担を抑えるため、少なめにする
-const CONCURRENCY = 8;
 
-type Named = { name: string; url: string };
-type LangName = { name: string; language: Named };
 type Species = {
   id: number;
   name: string;
@@ -41,55 +35,6 @@ type Pokemon = {
 };
 type PokemonForm = { is_default: boolean; is_battle_only: boolean; names: LangName[]; form_names: LangName[] };
 type HasNames = { names: LangName[] };
-
-// PokéAPIから1つ取る。手元に保存した物があれば、それを使う
-async function getJson<T>(resourceUrl: string): Promise<T> {
-  // 末尾の「/」を外して取る（末尾に「/」が付いたURLだけ、データの代わりに {"status":200,"message":"OK"} が返ることがあった。docs/gotchas.md）
-  const url = resourceUrl.replace(/\/$/, "");
-  const file = path.join(CACHE_DIR, url.replace(API, "").replace(/[^a-z0-9-]+/gi, "_") + ".json");
-  const cached = await readFile(file, "utf8").catch((error: NodeJS.ErrnoException) => {
-    if (error.code === "ENOENT") return null; // まだ保存していない
-    throw error;
-  });
-  if (cached !== null) return JSON.parse(cached) as T;
-
-  const response = await fetch(url);
-  if (!response.ok) throw new Error(`PokéAPIから取れませんでした：${response.status} ${url}`);
-  const text = await response.text();
-  const body = JSON.parse(text);
-  if (typeof body.id !== "number" && !Array.isArray(body.results)) {
-    throw new Error(`PokéAPIの返事にデータがありません：${url} ${text.slice(0, 100)}`);
-  }
-  // 途中で止まっても書きかけのファイルが残らないよう、別の名前で書いてから名前を変える
-  await writeFile(`${file}.tmp`, text);
-  await rename(`${file}.tmp`, file);
-  return body as T;
-}
-
-// 一覧の1つずつに fn を、同時に CONCURRENCY 個まで流す（結果の並びは元の並びのまま）
-async function mapLimit<T, R>(items: T[], fn: (item: T) => Promise<R>): Promise<R[]> {
-  const results: R[] = new Array(items.length);
-  let next = 0;
-  async function worker() {
-    while (next < items.length) {
-      const i = next++;
-      results[i] = await fn(items[i]);
-    }
-  }
-  await Promise.all(Array.from({ length: CONCURRENCY }, worker));
-  return results;
-}
-
-function findName(names: LangName[], language: string): string | undefined {
-  return names.find((n) => n.language.name === language)?.name;
-}
-
-// 日本語の名前（かな）。無ければ止める（英語で代わりに埋めない）
-function jaName(names: LangName[], what: string): string {
-  const name = findName(names, "ja-hrkt") ?? findName(names, "ja");
-  if (name === undefined) throw new Error(`日本語の名前がありません：${what}`);
-  return name;
-}
 
 function enName(names: LangName[], what: string): string {
   const name = findName(names, "en");
@@ -119,8 +64,6 @@ function baseStats(pokemon: Pokemon): PokemonDetail["baseStats"] {
 }
 
 async function main() {
-  await mkdir(CACHE_DIR, { recursive: true });
-
   // 1. すべての種類（図鑑の番号ごと）と、その姿（PokéAPIのpokemon）を取る
   const speciesList = await getJson<{ results: Named[] }>(`${API}pokemon-species?limit=100000`);
   const allSpecies = await mapLimit(speciesList.results, (s) => getJson<Species>(s.url));
