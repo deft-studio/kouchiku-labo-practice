@@ -32,7 +32,7 @@ export type PokemonDetail = {
   };
   /** 特性。isHiddenは隠れ特性の印 */
   abilities: { nameJa: string; isHidden: boolean }[];
-  /** スカーレット・バイオレットで覚える技（日本語の名前） */
+  /** スカーレット・バイオレットで覚える技（日本語の名前）。進化前の姿の技も入っている */
   moves: string[];
   isLegendary: boolean;
   isMythical: boolean;

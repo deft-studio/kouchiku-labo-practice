@@ -40,6 +40,31 @@ describe("決まったポケモンのデータが正しい", () => {
   });
 });
 
+describe("SVで覚える技に、進化前の姿の技も入っている", () => {
+  test("カメールに、ゼニガメがタマゴから覚えるねこだましがある。進化後のカメックスだけが覚えるハイドロカノンは無い", () => {
+    expect(getPokemonDetail("wartortle")?.moves).toContain("ねこだまし");
+    expect(getPokemonDetail("wartortle")?.moves).not.toContain("ハイドロカノン");
+  });
+
+  test("地方の姿は、同じ地方の進化前の姿の技を持つ（アローラのサンドパンに、アローラのサンドのこおりのつぶて）", () => {
+    expect(getPokemonDetail("sandslash-alola")?.moves).toContain("こおりのつぶて");
+  });
+
+  test("規則で決まらない進化前の姿は、手で指定した姿の技を持つ（イダイトウに、しろすじのバスラオのおはかまいり）", () => {
+    expect(getPokemonDetail("basculegion-male")?.moves).toContain("おはかまいり");
+    expect(getPokemonDetail("basculegion-female")?.moves).toContain("おはかまいり");
+  });
+
+  test("ドーブルは、スケッチで覚えられるほかのポケモンの技（キノコのほうし）を持つ", () => {
+    expect(getPokemonDetail("smeargle")?.moves).toContain("キノコのほうし");
+  });
+
+  test("ネクロズマの日食の姿にメテオドライブ、月食の姿にシャドーレイがある（合体した時に覚える技）", () => {
+    expect(getPokemonDetail("necrozma-dusk")?.moves).toContain("メテオドライブ");
+    expect(getPokemonDetail("necrozma-dawn")?.moves).toContain("シャドーレイ");
+  });
+});
+
 describe("スカーレット・バイオレットで使えるポケモンが入っている", () => {
   test("追加コンテンツのポケモン（碧の仮面のオーガポン・藍の円盤のテラパゴス）が入っている", () => {
     expect(listIds()).toEqual(expect.arrayContaining(["ogerpon", "terapagos"]));
