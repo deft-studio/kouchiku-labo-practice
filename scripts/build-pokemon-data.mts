@@ -5,6 +5,8 @@
 //   HOMEから移せばSVで使えるポケモンにも、この記録がある（SVに移せないトゲピーや、メガシンカの姿には無い）
 // - 戦闘中だけの姿（マイティフォルムなど）は、PokéAPIの「戦闘中だけ」の印で外す。印が無いメテノのコアの姿だけは、名前を指定して外す
 // - 同じ図鑑の番号の姿は、タイプ・特性・種族値のどれかが違う時だけ、別々のポケモンとして並べる
+// - SVで覚える技には、進化前の姿（その前の姿も含む）のSVで覚える技も足す。
+//   PokéAPIは、タマゴから覚える技を進化前の姿にだけ載せているため（例：ねこだましは、ゼニガメにはあり、カメールには無い）
 // - PokéAPIから取ったデータは、手元に保存する（scripts/pokeapi.mts）
 
 import { mkdir, writeFile } from "node:fs/promises";
@@ -16,12 +18,32 @@ const OUT_DIR = path.join(import.meta.dirname, "..", "data");
 // SVの本編と、追加コンテンツ（碧の仮面・藍の円盤）
 const SV_VERSION_GROUPS = new Set(["scarlet-violet", "the-teal-mask", "the-indigo-disk"]);
 
+// 進化前の姿は、同じ地方の姿（例：sandslash-alola → sandshrew-alola）、無ければ基本の姿にする。
+// この規則で決まらない物だけを、手で書く（進化後の姿 → 進化前の姿）
+const MANUAL_PRE_EVOLUTIONS: Record<string, string> = {
+  // 地方の姿から、別の種類へ進化する
+  perrserker: "meowth-galar",
+  sneasler: "sneasel-hisui",
+  overqwil: "qwilfish-hisui",
+  clodsire: "wooper-paldea",
+  "basculegion-male": "basculin-white-striped",
+  "basculegion-female": "basculin-white-striped",
+  // たそがれのすがたには、マイペースのイワンコだけが進化する
+  "lycanroc-dusk": "rockruff-own-tempo",
+};
+// PokéAPIのSVのデータに無い、ソルガレオ・ルナアーラと合体した時に覚える技
+const EXTRA_MOVES: Record<string, string[]> = {
+  "necrozma-dusk": ["sunsteel-strike"],
+  "necrozma-dawn": ["moongeist-beam"],
+};
+
 type Species = {
   id: number;
   name: string;
   names: LangName[];
   is_legendary: boolean;
   is_mythical: boolean;
+  evolves_from_species: Named | null;
   varieties: { is_default: boolean; pokemon: Named }[];
 };
 type Pokemon = {
@@ -93,9 +115,41 @@ async function main() {
   }
   kept.sort((a, b) => a.species.id - b.species.id || a.pokemon.id - b.pokemon.id);
 
-  // 4. タイプ・特性・SVで覚える技の名前を取る
-  const svMoves = (p: Pokemon) => p.moves.filter((m) => m.version_group_details.some((d) => SV_VERSION_GROUPS.has(d.version_group.name)));
-  const urls = new Set(kept.flatMap((v) => [...v.pokemon.types.map((t) => t.type.url), ...v.pokemon.abilities.map((a) => a.ability.url), ...svMoves(v.pokemon).map((m) => m.move.url)]));
+  // 4. SVで覚える技を決めて、タイプ・特性・技の名前を取る
+  const svMoves = (p: Pokemon) => p.moves.filter((m) => m.version_group_details.some((d) => SV_VERSION_GROUPS.has(d.version_group.name))).map((m) => m.move);
+  const speciesByName = new Map(allSpecies.map((s) => [s.name, s]));
+  const pokemonByName = new Map(fetched.map((v) => [v.pokemon.name, v.pokemon]));
+  for (const [from, to] of Object.entries(MANUAL_PRE_EVOLUTIONS)) {
+    if (!pokemonByName.has(from) || !pokemonByName.has(to)) throw new Error(`手で書いた進化前の姿が、PokéAPIにありません：${from} → ${to}`);
+  }
+  // 進化前の姿を、近い順に並べる（例：カメックス → カメール、ゼニガメ）
+  const preEvolutions = (species: Species, pokemon: Pokemon): Pokemon[] => {
+    const pre = species.evolves_from_species && speciesByName.get(species.evolves_from_species.name);
+    if (!pre) return [];
+    const suffix = pokemon.name.slice(species.name.length); // 例：sandslash-alola → -alola
+    const name =
+      MANUAL_PRE_EVOLUTIONS[pokemon.name] ??
+      pre.varieties.find((v) => v.pokemon.name === `${pre.name}${suffix}`)?.pokemon.name ??
+      pre.varieties.find((v) => v.is_default)!.pokemon.name;
+    const prePokemon = pokemonByName.get(name)!;
+    return [prePokemon, ...preEvolutions(pre, prePokemon)];
+  };
+  // SVでどれかのポケモンが覚える技（ドーブルは、スケッチで相手の技をほぼどれでも覚えられるので、これを全部入れる）
+  const allSvMoves = new Map(kept.flatMap((v) => svMoves(v.pokemon)).map((m) => [m.name, m]));
+  const learnable = (v: (typeof kept)[number]): Named[] => {
+    if (v.species.name === "smeargle") return [...allSvMoves.values()];
+    const extras = (EXTRA_MOVES[v.pokemon.name] ?? []).map((name) => {
+      const move = allSvMoves.get(name);
+      if (!move) throw new Error(`手で足す技が、SVで覚える技にありません：${v.pokemon.name} の ${name}`);
+      return move;
+    });
+    const moves = [...[v.pokemon, ...preEvolutions(v.species, v.pokemon)].flatMap(svMoves), ...extras];
+    return [...new Map(moves.map((m) => [m.name, m])).values()]; // 同じ技は1つにする（最初に出た順）
+  };
+  const movesById = new Map(kept.map((v) => [v.pokemon.name, learnable(v)]));
+  const urls = new Set(
+    kept.flatMap((v) => [...v.pokemon.types.map((t) => t.type.url), ...v.pokemon.abilities.map((a) => a.ability.url), ...movesById.get(v.pokemon.name)!.map((m) => m.url)]),
+  );
   const namesByUrl = new Map<string, LangName[]>();
   await mapLimit([...urls], async (url) => {
     namesByUrl.set(url, (await getJson<HasNames>(url)).names);
@@ -137,7 +191,7 @@ async function main() {
     types: e.types,
     baseStats: baseStats(e.v.pokemon),
     abilities: e.v.pokemon.abilities.sort((a, b) => a.slot - b.slot).map((a) => ({ nameJa: ja(a.ability.url), isHidden: a.is_hidden })),
-    moves: svMoves(e.v.pokemon).map((m) => ja(m.move.url)),
+    moves: movesById.get(e.v.pokemon.name)!.map((m) => ja(m.url)),
     isLegendary: e.v.species.is_legendary,
     isMythical: e.v.species.is_mythical,
   }));

@@ -1,5 +1,5 @@
 import { describe, expect, test } from "vitest";
-import { getPokemonList } from "@/lib/pokemon-data";
+import { getPokemonDetail, getPokemonList } from "@/lib/pokemon-data";
 import { getSmogonSetIds, getSmogonSets, type BattleFormat } from "@/lib/smogon-sets";
 
 const formats: BattleFormat[] = ["singles", "doubles"];
@@ -94,6 +94,16 @@ describe("姿違いのポケモンの型が、正しい姿ごとの印に付い�
     expect(items.map((i) => i.name)).toEqual(["くちたけん"]);
     // くちたけんを持たないザシアンの数も合わせて数えるので、100%にはならない
     expect(items[0].percent).toBeLessThan(100);
+  });
+});
+
+describe("型の技が、どれもそのポケモンのSVで覚える技にある", () => {
+  test.each(formats)("%s", (format) => {
+    const notLearnable = getSmogonSetIds(format).flatMap((id) => {
+      const learnable = new Set(getPokemonDetail(id)?.moves);
+      return (getSmogonSets(format, id)?.moves ?? []).filter((m) => !learnable.has(m.name)).map((m) => `${id} の ${m.name}`);
+    });
+    expect(notLearnable).toEqual([]);
   });
 });
 
