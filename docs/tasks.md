@@ -101,3 +101,4 @@
 ## 後でやること
 
 - READMEに、スクリーンショットと苦労した点を足す（タスク16が終わってから）
+- TypeScriptを7に上げる（DependabotのPR #5。開いたまま残している）：lintの道具（typescript-eslint）がTypeScript 6.0までしか対応していないので、対応してから上げる
